@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T01:48:43.903994+00:00",
+  "actualizado": "2026-12-08T13:04:44.540623+00:00",
   "resultados": [
     {
       "hay_señal": false,
@@ -10,10 +10,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "AAPL",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 349.46,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -133,54 +133,54 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 349.46
         }
       ],
       "noticias": [
         {
-          "titulo": "Apple is considering an App Store for AI agents: Report",
-          "link": "https://finance.yahoo.com/technology/article/apple-is-considering-an-app-store-for-ai-agents-report-144629154.html",
+          "titulo": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
+          "link": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
           "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
-          "link": "https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html",
-          "fuente": "Yahoo Finance"
+          "titulo": "This Week In Cloud AI - AIaaS Surge: Transforming Industries with Scalable Solutions",
+          "link": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-aiaas-surge-123740290.html",
+          "fuente": "Simply Wall St."
         },
         {
-          "titulo": "Why John Morgan spends $700M a year on advertising his law firm",
-          "link": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html",
-          "fuente": "Yahoo Finance Video"
-        },
-        {
-          "titulo": "Apple Stock Is Expensive. Don’t Sell It.",
-          "link": "https://www.barrons.com/articles/apple-stock-expensive-dont-sell-803e8fe4?siteid=yhoof2&yptr=yahoo",
+          "titulo": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+          "link": "https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d?siteid=yhoof2&yptr=yahoo",
           "fuente": "Barrons.com"
         },
         {
-          "titulo": "iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets",
-          "link": "https://finance.yahoo.com/technology/ai/articles/iphone-owners-claim-piece-apple-203818523.html",
-          "fuente": "Fortune"
+          "titulo": "Ferrari CEO Admits Wrong Color but Luce Sold Out for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ferrari-ceo-admits-wrong-color-123016206.html",
+          "fuente": "GuruFocus.com"
+        },
+        {
+          "titulo": "Micron Looks ‘Eerily’ Like Apple Before Its Stock Buybacks",
+          "link": "https://www.barrons.com/articles/micron-stock-buybacks-apple-5a68aa1a?siteid=yhoof2&yptr=yahoo",
+          "fuente": "Barrons.com"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Nuevas iniciativas en IA y respaldo de analistas sostienen la confianza en la empresa.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Los titulares destacan la exploración de una tienda de aplicaciones para IA y la firmeza del valor según analistas. Aunque hay un costo por el acuerdo de Siri, la percepción defensiva del activo domina. Por lo tanto, el precio podría mantener una tendencia positiva en los próximos días."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "Titulares mixtos y comparaciones desfavorables frente a competidores en el sector de inteligencia artificial.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "Las noticias sugieren que los inversores están replanteándose sus inversiones en IA y prefiriendo a otras empresas sobre Apple. Esto podría provocar que el precio se mantenga estable o sin grandes saltos en los próximos días. Cabe aclarar que esta interpretación proviene solo de la lectura de los titulares y no es una garantía."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "reversion",
-      "direccion": "long",
-      "confianza": "baja",
-      "entrada": NaN,
-      "stop_loss": NaN,
-      "objetivo": NaN,
-      "ratio_riesgo_beneficio": NaN,
-      "razon": "El RSI está en 27.1, una zona de sobreventa que históricamente anticipa un posible giro.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "MSFT",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 458.57,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -300,7 +300,7 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 458.57
         }
       ],
       "noticias": [
@@ -310,30 +310,30 @@
           "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "Why OpenAI's growth rate is becoming Microsoft's problem",
-          "link": "https://finance.yahoo.com/video/why-openais-growth-rate-is-becoming-microsofts-problem-152350032.html",
-          "fuente": "Yahoo Finance Video"
+          "titulo": "Khazna Data Centers completes critical construction phase of UAE-US AI complex",
+          "link": "https://www.intellinews.com/khazna-data-centers-completes-critical-construction-phase-of-uae-us-ai-complex/",
+          "fuente": "IntelliNews"
         },
         {
-          "titulo": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
-          "link": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
-          "fuente": "Yahoo Finance Video"
-        },
-        {
-          "titulo": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
-          "link": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html",
-          "fuente": "Yahoo Finance"
-        },
-        {
-          "titulo": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html",
+          "titulo": "This Week In Cloud AI - AIaaS Surge: Transforming Industries with Scalable Solutions",
+          "link": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-aiaas-surge-123740290.html",
           "fuente": "Simply Wall St."
+        },
+        {
+          "titulo": "Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe",
+          "link": "https://finance.yahoo.com/technology/articles/amazon-microsoft-must-loosen-cloud-122223814.html",
+          "fuente": "GuruFocus.com"
+        },
+        {
+          "titulo": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
+          "link": "https://247wallst.com/investing/2026/12/08/nvidia-just-lost-its-top-3-spot-microsoft-passed-it-in-market-cap/",
+          "fuente": "24/7 Wall St."
         }
       ],
-      "noticias_sentimiento": "negativo",
-      "noticias_resumen": "La desaceleración de OpenAI afecta directamente las expectativas de crecimiento.",
-      "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "Las noticias enfatizan cómo los problemas de crecimiento de OpenAI están golpeando la cotización de Microsoft. La incertidumbre sobre el retorno del gasto masivo en inteligencia artificial pesa fuertemente en el mercado. Esto sugiere que el valor podría seguir sufriendo caídas en el corto plazo."
+      "noticias_sentimiento": "positivo",
+      "noticias_resumen": "Destaca por superar a Nvidia en valor de mercado y avanzar en infraestructura para IA.",
+      "noticias_perspectiva": "alcista",
+      "noticias_prediccion": "Haber recuperado el puesto frente a Nvidia y los avances en centros de datos generan confianza entre los inversores a pesar de ciertas presiones regulatorias en Europa. Por este motivo, el precio podría mostrar una tendencia a la subida en el corto plazo. Recuerde que este análisis se basa únicamente en las noticias recientes y no asegura ningún resultado."
     },
     {
       "hay_señal": false,
@@ -344,10 +344,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "NVDA",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 130.87,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -467,10 +467,15 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 130.87
         }
       ],
       "noticias": [
+        {
+          "titulo": "The Federal Reserve could be the stock market's next big problem",
+          "link": "https://finance.yahoo.com/markets/article/the-federal-reserve-could-be-the-stock-markets-next-big-problem-125642145.html",
+          "fuente": "Yahoo Finance"
+        },
         {
           "titulo": "Wall Street is sorting the AI trade by who can pay for it",
           "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
@@ -490,17 +495,12 @@
           "titulo": "Why Cerebras is partnering with Nvidia",
           "link": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
           "fuente": "Yahoo Finance Video"
-        },
-        {
-          "titulo": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
-          "link": "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html",
-          "fuente": "Yahoo Finance"
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "Demandas de accionistas y posibles controles de exportación generan incertidumbre.",
+      "noticias_resumen": "Pérdida del podio de capitalización, posibles restricciones de exportación y mayor exigencia de Wall Street.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "Los titulares mencionan demandas legales, desacuerdos sobre acuerdos secretos y mayores controles a la exportación de IA. Estas novedades provocaron ventas y cautela entre los inversores. Salvo noticias positivas de último momento, el precio podría inclinarse a la baja."
+      "noticias_prediccion": "Los titulares señalan que los inversores se han vuelto más exigentes con las empresas del sector y que la compañía perdió su lugar frente a Microsoft. Sumado a las preocupaciones sobre regulaciones de exportación, la cotización podría tender a la baja en los próximos días. Esta perspectiva es solo una lectura informativa de los titulares actuales."
     },
     {
       "hay_señal": false,
@@ -511,10 +511,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "JPM",
       "sector": "Finanzas",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 314.78,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -634,40 +634,40 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 314.78
         }
       ],
       "noticias": [
         {
-          "titulo": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
-          "link": "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html",
-          "fuente": "Yahoo Finance"
+          "titulo": "Wall Street’s Most Secretive Trading Firm Triples Down on CoreWeave Stock After Failed First Bet",
+          "link": "https://247wallst.com/investing/2026/12/08/wall-streets-most-secretive-trading-firm-triples-down-on-coreweave-stock-after-failed-first-bet/",
+          "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
-          "link": "https://finance.yahoo.com/markets/article/jamie-dimon-warns-of-10-times-more-errors-as-companies-race-to-counter-ai-threats-144635699.html",
-          "fuente": "Yahoo Finance"
+          "titulo": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here’s What Happened When SpaceX Did the Same Thing.",
+          "link": "https://www.fool.com/investing/2026/12/08/anthropic-joins-the-nasdaq-100-on-dec-21-here-s-what-happened-when-spacex-did-the-same-thing/",
+          "fuente": "Motley Fool"
         },
         {
-          "titulo": "Why private equity may be eyeing law firms like Morgan & Morgan",
-          "link": "https://finance.yahoo.com/video/why-private-equity-may-eyeing-120000576.html",
-          "fuente": "Yahoo Finance Video"
+          "titulo": "Jamie Dimon Compares AI Labs’ Cyber Defense to a “Fire Extinguisher From the Arsonists.” JPMorgan Faces the Bill",
+          "link": "https://www.tikr.com/blog/jamie-dimon-compares-ai-labs-cyber-defense-to-a-fire-extinguisher-from-the-arsonists-jpmorgan-faces-the-bill?ref=yahoofinance&tlnk=yf-261208-v4f267hc",
+          "fuente": "TIKR"
         },
         {
-          "titulo": "Why John Morgan spends $700M a year on advertising his law firm",
-          "link": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html",
-          "fuente": "Yahoo Finance Video"
+          "titulo": "Dassault hits highest since April on J.P. Morgan’s India Rafale deal optimism",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dassault-hits-highest-since-april-101611964.html",
+          "fuente": "Investing.com"
         },
         {
-          "titulo": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
-          "link": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
-          "fuente": "BeInCrypto"
+          "titulo": "JPMorgan (JPM) Stock Could Be A Bargain As Settlement Questions Linger",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-stock-could-bargain-101153324.html",
+          "fuente": "Simply Wall St."
         }
       ],
       "noticias_sentimiento": "neutral",
-      "noticias_resumen": "El respaldo al ciclo de la IA compensa las advertencias sobre riesgos y retrasos.",
+      "noticias_resumen": "Señales divididas entre oportunidades de compra y preocupaciones por litigios o costes de ciberseguridad.",
       "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "Por un lado, la firma afirma que el ciclo de la inteligencia artificial sigue intacto, pero por otro su CEO advierte sobre errores y retrasos en tokenización. Esta mezcla de señales contradictorias suele generar indecisión entre los inversores. Se prevé un movimiento lateral sin una dirección clara en el corto plazo."
+      "noticias_prediccion": "Existen titulares optimistas que Ven a la acción como una oportunidad a buen precio y destacan acuerdos en India, pero persisten dudas sobre disputas legales y gastos en ciberseguridad. Debido a estas fuerzas opuestas, el valor de la acción podría moverse de manera lateral a corto plazo. Es importante remarcar que esto refleja solo la tendencia de los titulares."
     },
     {
       "hay_señal": false,
@@ -678,10 +678,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "V",
       "sector": "Finanzas",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 433.56,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -801,10 +801,15 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 433.56
         }
       ],
       "noticias": [
+        {
+          "titulo": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
+          "link": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270",
+          "fuente": "CryptoProwl"
+        },
         {
           "titulo": "What Could Visa Stock Be Worth Three Years From Now?",
           "link": "https://www.trefis.com/stock/v/articles/631782/what-could-visa-stock-be-worth-three-years-from-now/2026-12-07",
@@ -824,17 +829,12 @@
           "titulo": "Visa (V): A Payments Compounder Adapting to Stablecoins",
           "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-payments-compounder-adapting-155056355.html",
           "fuente": "Insider Monkey"
-        },
-        {
-          "titulo": "Visa and ADP Both Raised Their Dividends by Double Digits Heading Into 2027",
-          "link": "https://247wallst.com/investing/2026/12/06/visa-and-adp-both-raised-their-dividends-by-double-digits-heading-into-2027/",
-          "fuente": "24/7 Wall St."
         }
       ],
       "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Aumentos de dividendos de dos dígitos y adaptación a criptoactivos impulsan la acción.",
+      "noticias_resumen": "Sólida posición en el sector de pagos y buena adaptación a tecnologías emergentes como stablecoins.",
       "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La empresa destaca por el sólido incremento en sus dividendos y su capacidad de adaptación a las monedas estables. Estos factores muestran un negocio estable que sigue generando confianza en el mercado. La lectura sugiere que la cotización podría buscar valores más altos en los próximos días."
+      "noticias_prediccion": "La información resalta el potencial constante de la compañía y su capacidad para integrarse con nuevas tendencias como las stablecoins. Este panorama favorable podría presionar el precio levemente hacia arriba en los próximos días. Esta estimación es una interpretación de las noticias y no constituye una certeza."
     },
     {
       "hay_señal": false,
@@ -845,10 +845,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "XOM",
       "sector": "Energía",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 162.15,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -968,7 +968,7 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 162.15
         }
       ],
       "noticias": [
@@ -999,9 +999,9 @@
         }
       ],
       "noticias_sentimiento": "neutral",
-      "noticias_resumen": "La caída del precio del petróleo frena el impulso a pesar de sus atractivos dividendos.",
+      "noticias_resumen": "La caída general del petróleo contrarresta su atractivo como empresa generadora de dividendos.",
       "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "Aunque la acción resistió mejor que la caída generalizada del crudo, el entorno del sector energético genera prudencia. Su atractivo pago de dividendos sostiene la cotización pero frena un gran avance alcista. Lo más probable es un comportamiento estable o de movimiento lateral en el corto plazo."
+      "noticias_prediccion": "A pesar de la baja reciente en los precios del petróleo, las noticias enfatizan que sigue siendo una acción muy buscada por quienes desean ingresos pasivos por dividendos. Es probable que la cotización oscile sin una dirección clara mientras el sector energético busca estabilidad. Tenga presente que esta visión se limita estrictamente a los titulares analizados."
     },
     {
       "hay_señal": false,
@@ -1012,10 +1012,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "CVX",
       "sector": "Energía",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 212.02,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -1135,10 +1135,15 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 212.02
         }
       ],
       "noticias": [
+        {
+          "titulo": "Berkshire Hathaway Paid 1 Cash Dividend in Warren Buffett's 60 Years in Charge. Here's What Shareholders Got in Return.",
+          "link": "https://www.fool.com/investing/2026/12/08/berkshire-hathaway-paid-1-cash-dividend-in-warren-buffetts-60-years-in-charge-heres-what-shareholders-got-instead/",
+          "fuente": "Motley Fool"
+        },
         {
           "titulo": "Coca-Cola, Bank of America and Chevron Pay Berkshire Hathaway $2 Billion a Year in Dividends",
           "link": "https://www.tikr.com/blog/coca-cola-bank-of-america-and-chevron-pay-berkshire-hathaway-2-billion-a-year-in-dividends?ref=yahoofinancedividend&tlnk=yf-261207-v4846r5r",
@@ -1158,17 +1163,12 @@
           "titulo": "25% Upside for Chevron? Wells Fargo Thinks So, and Here’s How",
           "link": "https://www.tikr.com/blog/25-upside-for-chevron-wells-fargo-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261206-348q29q4",
           "fuente": "TIKR"
-        },
-        {
-          "titulo": "3 Top Dividend Stocks With Yields Over 3%",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/3-top-dividend-stocks-yields-090741648.html",
-          "fuente": "Simply Wall St."
         }
       ],
       "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Recomendaciones favorables de analistas y sólidos dividendos respaldan la empresa.",
+      "noticias_resumen": "Proyecciones muy favorables de analistas y fuerte respaldo por el pago constante de dividendos.",
       "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Informes de analistas ven un potencial de subida del 25% y resaltan su constante pago de dividendos a grandes inversores. A diferencia del contexto bajista del petróleo, las noticias específicas sobre la empresa son optimistas. El precio podría mostrar una inclinación hacia la subida en las próximas jornadas."
+      "noticias_prediccion": "Las noticias destacan que firmas de inversión ven un potencial de subida del 25% y resaltan su importante rol en el pago de dividendos a grandes inversores. Estos factores podrían impulsar el precio hacia la subida en los próximos días. Esta proyección responde únicamente al tono de la información pública reciente."
     },
     {
       "hay_señal": false,
@@ -1179,10 +1179,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "AMZN",
       "sector": "Consumo",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 255.26,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -1302,40 +1302,40 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 255.26
         }
       ],
       "noticias": [
+        {
+          "titulo": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
+          "link": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
+          "fuente": "Yahoo Finance"
+        },
         {
           "titulo": "Wall Street is sorting the AI trade by who can pay for it",
           "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
           "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
-          "link": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html",
-          "fuente": "Yahoo Finance"
+          "titulo": "Amazon trials collaborative delivery robots in Austin, US",
+          "link": "https://www.retail-insight-network.com/news/amazon-trials-collaborative-delivery-robots-austin/",
+          "fuente": "Retail Insight Network"
         },
         {
-          "titulo": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
-          "link": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html",
+          "titulo": "Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe",
+          "link": "https://finance.yahoo.com/technology/articles/amazon-microsoft-must-loosen-cloud-122223814.html",
+          "fuente": "GuruFocus.com"
+        },
+        {
+          "titulo": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/15-internet-stocks-9t-market-120607988.html",
           "fuente": "Investing.com"
-        },
-        {
-          "titulo": "Ora CEO: Travel websites must be 'completely changed' for AI agents",
-          "link": "https://finance.yahoo.com/video/ora-ceo-travel-websites-must-be-completely-changed-for-ai-agents-221059938.html",
-          "fuente": "Yahoo Finance Video"
-        },
-        {
-          "titulo": "Amazon's Profit Got An Anthropic Boost. Its Stock Didn't.",
-          "link": "https://www.trefis.com/stock/amzn/articles/631897/amazon-s-profit-got-an-anthropic-boost-its-stock-didn-t/2026-12-07",
-          "fuente": "Trefis"
         }
       ],
       "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Grandes proyectos de infraestructura e ingresos por IA mejoran las perspectivas.",
+      "noticias_resumen": "Se posiciona como una de las acciones favoritas de los analistas e innova en logística robotizada.",
       "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La construcción del mayor centro de datos en Reino Unido y el impulso de ganancias por su inversión en Anthropic son noticias muy favorables. Aunque el mercado reaccionó con cautela inicial, los factores fundamentales señalados son positivos. Esto podría presionar el precio al alza en los próximos días."
+      "noticias_prediccion": "La inclusión entre las mejores opciones para comprar según analistas y sus pruebas con robots de entrega generan expectativas favorables a pesar de las exigencias regulatorias europeas. Es posible que el precio experimente una inclinación alcista a corto plazo. Esta apreciación es solo el resultado de leer las noticias y no una predicción segura."
     },
     {
       "hay_señal": false,
@@ -1346,10 +1346,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "KO",
       "sector": "Consumo",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 96.34,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -1469,15 +1469,10 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 96.34
         }
       ],
       "noticias": [
-        {
-          "titulo": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
-          "link": "https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html",
-          "fuente": "Yahoo Finance"
-        },
         {
           "titulo": "In 1919 a Banker in a Florida Tobacco Town Urged Farmers and Widows to Put Their Money in Coca-Cola at $40 a Share. The Families Wrote It Into Their Wills, and by 1996 the Town Held $375 Million of It",
           "link": "https://247wallst.com/investing/2026/12/07/in-1919-a-banker-in-a-florida-tobacco-town-urged-farmers-and-widows-to-put-their-money-in-coca-cola-at-40-a-share-the-families-wrote-it-into-their-wills-and-by-1996-the-town-held-375-million-of-it/",
@@ -1494,15 +1489,20 @@
           "fuente": "Simply Wall St."
         },
         {
+          "titulo": "Remembering Warren Buffett: 2 of the Oracle of Omaha’s Greatest Stock Picks",
+          "link": "https://www.barchart.com/story/news/9174463/remembering-warren-buffett-2-of-the-oracle-of-omahas-greatest-stock-picks",
+          "fuente": "Barchart"
+        },
+        {
           "titulo": "Coca-Cola, Bank of America and Chevron Pay Berkshire Hathaway $2 Billion a Year in Dividends",
           "link": "https://www.tikr.com/blog/coca-cola-bank-of-america-and-chevron-pay-berkshire-hathaway-2-billion-a-year-in-dividends?ref=yahoofinancedividend&tlnk=yf-261207-v4846r5r",
           "fuente": "TIKR"
         }
       ],
       "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Su perfil histórico de refugio seguro y dividendos constantes atrae a los inversores.",
+      "noticias_resumen": "Recomendada como una inversión sólida respaldada por un largo historial de dividendos.",
       "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Las publicaciones destacan su historial de generación de riqueza a largo plazo y la constante recepción de dividendos por parte de firmas como Berkshire Hathaway. En momentos de volatilidad, este tipo de activos suele captar capital conservador. La perspectiva apunta a un firme comportamiento alcista en el corto plazo."
+      "noticias_prediccion": "Los titulares posicionan a la empresa como una de las mejores opciones para invertir actualmente y recuerdan el gran valor que ha aportado a inversores históricos. Este sentimiento de refugio seguro puede empujar la cotización hacia arriba en los días venideros. Vale aclarar que esto no es una garantía sino una evaluación de las noticias."
     },
     {
       "hay_señal": false,
@@ -1513,10 +1513,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "SPY",
       "sector": "Índices",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 721.14,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -1636,10 +1636,20 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 721.14
         }
       ],
       "noticias": [
+        {
+          "titulo": "Wednesday’s Fed Rate Hike Could Be Bigger Than Wall Street Expects. Here’s Why",
+          "link": "https://247wallst.com/investing/2026/12/08/wednesdays-fed-rate-hike-could-be-bigger-than-wall-street-expects-heres-why/",
+          "fuente": "24/7 Wall St."
+        },
+        {
+          "titulo": "Stock Market: Will S&P 500 Open Up or Down Today?",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+          "fuente": "Benzinga Prediction Markets"
+        },
         {
           "titulo": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
           "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc",
@@ -1654,22 +1664,12 @@
           "titulo": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?",
           "link": "https://finance.yahoo.com/economy/policy/articles/trump-says-warsh-never-seen-193009513.html",
           "fuente": "Benzinga"
-        },
-        {
-          "titulo": "Cisco Has Raised Its Dividend 62% Since 2017. Here’s What $1,000 Invested Then Would Be Worth Today",
-          "link": "https://247wallst.com/investing/2026/12/07/cisco-has-raised-its-dividend-62-since-2017-heres-what-1000-invested-then-would-be-worth-today/",
-          "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
-          "link": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07",
-          "fuente": "Trefis"
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "La debilidad en grandes tecnológicas y dudas sobre tasas de interés arrastran al índice.",
+      "noticias_resumen": "Preocupación por posibles subidas de tasas de la Reserva Federal y caída del sector tecnológico.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "La caída de componentes clave como Nvidia y Tesla ha provocado retrocesos en el fondo que replica al S&P 500. Además, la incertidumbre sobre las futuras decisiones de tasas de interés añade presión vendedora. Es probable que la tendencia de corto plazo continúe con inclinación a la baja."
+      "noticias_prediccion": "La posibilidad de que la Reserva Federal aumente las tasas más de lo previsto junto a la debilidad de las grandes tecnológicas están afectando al índice. Esto podría provocar que el mercado se oriente a la baja en el corto plazo por cautela de los inversores. Esta deducción se basa exclusivamente en los titulares de hoy."
     },
     {
       "hay_señal": false,
@@ -1680,10 +1680,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "QQQ",
       "sector": "Índices",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 644.16,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -1803,10 +1803,20 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 644.16
         }
       ],
       "noticias": [
+        {
+          "titulo": "Meta Adds a Scam Alert to WhatsApp. Here’s What Matters for Investors",
+          "link": "https://247wallst.com/investing/2026/12/08/meta-adds-a-scam-alert-to-whatsapp-heres-what-matters-for-investors/",
+          "fuente": "24/7 Wall St."
+        },
+        {
+          "titulo": "What Is Going On With Applied Materials Stock On Tuesday?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/going-applied-materials-stock-tuesday-114144626.html",
+          "fuente": "Benzinga"
+        },
         {
           "titulo": "A Monthly Paycheck Is Good. QDTE Pays Weekly. Here’s What a $200,000 Position Collected in November",
           "link": "https://247wallst.com/investing/etf/2026/12/07/a-monthly-paycheck-is-good-qdte-pays-weekly-heres-what-a-200000-position-collected-in-november/",
@@ -1821,36 +1831,26 @@
           "titulo": "Tesla and SpaceX Called Off Merger Talks. The Two Stocks Make Up 22% of Cathie Wood’s ARKK",
           "link": "https://247wallst.com/investing/etf/2026/12/07/tesla-and-spacex-called-off-merger-talks-the-two-stocks-make-up-22-of-cathie-woods-arkk/",
           "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "2 Legends, 1 Bubble: Julian Robertson Quit and Stanley Druckenmiller Chased Tech in 2000",
-          "link": "https://247wallst.com/investing/2026/12/07/2-legends-1-bubble-julian-robertson-quit-and-stanley-druckenmiller-chased-tech-in-2000/",
-          "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html",
-          "fuente": "MT Newswires"
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "El sector tecnológico enfrenta ventas por dudas sobre la rentabilidad de la IA.",
+      "noticias_resumen": "Cierre a la baja arrastrado por la volatilidad y caídas en importantes acciones tecnológicas.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "Los titulares muestran retrocesos generalizados en las acciones tecnológicas de gran tamaño. Los temores sobre la sostenibilidad del gasto en inteligencia artificial y problemas legales en empresas líderes generan desconfianza. La cotización de este fondo probablemente tienda a bajar en los próximos días."
+      "noticias_prediccion": "Los titulares muestran caídas en el mercado estadounidense y problemas o desacuerdos en empresas clave del sector tecnológico como Tesla. Por esta razón, la tendencia inmediata de este fondo tecnológico podría inclinarse hacia abajo. Recuerde que se trata de un análisis periodístico y no de un pronóstico certero."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "ruptura",
+      "direccion": "long",
+      "confianza": "alta",
+      "entrada": 130.0,
+      "stop_loss": 119.6,
+      "objetivo": 150.8,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 13.6x el promedio, lo que sugiere que compradores fuertes están entrando.",
       "ticker": "AGXI",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 130.0,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -1970,28 +1970,28 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 130.0
         }
       ],
       "noticias": [],
       "noticias_sentimiento": "neutral",
-      "noticias_resumen": "Sin titulares ni noticias recientes disponibles para evaluar la tendencia.",
+      "noticias_resumen": "Ausencia de noticias o titulares recientes para evaluar el estado actual de la empresa.",
       "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "Al no haber información ni novedades recientes sobre esta empresa, no existen catalizadores claros que modifiquen la oferta o la demanda. Ante la falta de datos, la lectura del mercado se mantiene sin sesgo. El precio podría permanecer sin grandes cambios o lateral en el corto plazo."
+      "noticias_prediccion": "Al no disponerse de noticias recientes sobre la compañía, no existen catalizadores que muevan al mercado en una dirección concreta. Lo más probable es que el precio se mantenga estable o lateral hasta que haya novedades. Esta conclusión se debe puramente a la falta de información en los titulares."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "ruptura",
+      "direccion": "long",
+      "confianza": "alta",
+      "entrada": 189.06,
+      "stop_loss": 173.94,
+      "objetivo": 219.3,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 3.5x el promedio, lo que sugiere que compradores fuertes están entrando.",
       "ticker": "MOD",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 189.06,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -2111,15 +2111,10 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 189.06
         }
       ],
       "noticias": [
-        {
-          "titulo": "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
-          "link": "https://finance.yahoo.com/markets/stocks/article/modexus-stock-soars-on-report-that-samsung-is-nearing-a-15b-purchase-of-the-hvac-company-164418279.html",
-          "fuente": "Yahoo Finance"
-        },
         {
           "titulo": "Stocks to Watch Recap: Nvidia, Micron, TSMC",
           "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv?siteid=yhoof2&yptr=yahoo",
@@ -2139,26 +2134,31 @@
           "titulo": "Sector Update: Tech Stocks Fall Monday Afternoon",
           "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-182230563.html",
           "fuente": "MT Newswires"
+        },
+        {
+          "titulo": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/",
+          "fuente": "Motley Fool"
         }
       ],
       "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Reportes sobre una millonaria adquisición por parte de Samsung dispararon la acción.",
+      "noticias_resumen": "Fuerte subida del precio impulsada por informes de una adquisición multimillonaria por parte de Samsung.",
       "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El valor se disparó más de un 45% tras la noticia de que Samsung está cerca de comprar la empresa por 15.000 millones de dólares. Este tipo de anuncios suele mantener un fuerte interés comprador durante varios días. La perspectiva de corto plazo es alcista ante el fuerte impulso especulativo."
+      "noticias_prediccion": "La noticia de que Samsung está cerca de adquirir la empresa por una cifra multimillonaria disparó la cotización y genera un gran entusiasmo. Si el interés continúa, el precio podría seguir inclinándose al alza en los próximos días. Tenga en cuenta que esto es una lectura de los acontecimientos informativos y no una certeza bursátil."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "momentum",
+      "direccion": "long",
+      "confianza": "alta",
+      "entrada": 19.98,
+      "stop_loss": 18.38,
+      "objetivo": 23.18,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio se movió 6.56% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
       "ticker": "BLSH",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 19.98,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -2278,7 +2278,7 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 19.98
         }
       ],
       "noticias": [
@@ -2309,23 +2309,23 @@
         }
       ],
       "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Avances en activos tokenizados e inversión institucional generan entusiasmo.",
+      "noticias_resumen": "Creciente interés de inversores e instituciones en activos tokenizados y valores digitales.",
       "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Los titulares destacan la expansión hacia valores tokenizados y compras multimillonarias en el sector por parte de fondos reconocidos. La atención de los inversores en la innovación de servicios financieros impulsa el sentimiento positivo. Se anticipa que la cotización mantenga un sesgo alcista en el corto plazo."
+      "noticias_prediccion": "El interés continuo de los inversores minoristas e institucionales por los activos digitales y la tokenización favorece la percepción sobre la empresa. Esto podría traducirse en un movimiento de precio alcista a corto plazo. Esta lectura proviene solamente de lo expresado en los titulares."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "ruptura",
+      "direccion": "long",
+      "confianza": "alta",
+      "entrada": 91.09,
+      "stop_loss": 83.8,
+      "objetivo": 105.67,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 3.5x el promedio, lo que sugiere que compradores fuertes están entrando.",
       "ticker": "MMSI",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 91.09,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -2445,7 +2445,7 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 91.09
         }
       ],
       "noticias": [
@@ -2476,9 +2476,9 @@
         }
       ],
       "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Analistas consideran que la acción sigue estando barata tras un fuerte avance.",
+      "noticias_resumen": "Valoración atractiva según analistas a pesar de los recientes retrocesos del sector salud.",
       "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "A pesar de una leve debilidad general en el sector de salud, los informes sugieren que la acción se percibe atractiva aun después de subir un 37%. Este respaldo sobre su valoración indica que el mercado aún le ve margen de crecimiento. El precio podría continuar su tendencia alcista en los próximos días."
+      "noticias_prediccion": "Aunque el sector de la salud ha mostrado cierta debilidad, las noticias indican que la acción es percibida como barata tras un crecimiento destacado. Esto podría atraer compradores e impulsar el valor hacia la subida en el corto plazo. Cabe reiterar que se trata únicamente de un análisis sobre la información dada."
     },
     {
       "hay_señal": true,
@@ -2617,6 +2617,11 @@
       ],
       "noticias": [
         {
+          "titulo": "Brighthouse Financial (BHF) Falls to 5-Year Low After This Painful Surprise",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-falls-5-032257665.html",
+          "fuente": "Insider Monkey"
+        },
+        {
           "titulo": "Brighthouse Financial (BHF) Stock Looks Discounted After A 45% Slide",
           "link": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-stock-looks-001740086.html",
           "fuente": "Simply Wall St."
@@ -2635,31 +2640,26 @@
           "titulo": "Why Brighthouse Financial Plunged Today",
           "link": "https://www.fool.com/investing/2026/12/07/why-brighthouse-financial-plunged-today/",
           "fuente": "Motley Fool"
-        },
-        {
-          "titulo": "CSIQ, BHF Stocks Crash To New Multi-Year Lows – Here’s What Investors Are Watching",
-          "link": "https://stocktwits.com/news-articles/markets/equity/csiq-bhf-stocks-crash-to-new-multi-year-lows-here-s-what-investors-are-watching/cN5WpjHR9Mw",
-          "fuente": "Stocktwits"
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "La caída de una posible venta llevó a la acción a mínimos de varios años.",
+      "noticias_resumen": "Desplome de la cotización y mínimos de varios años tras la caída de un acuerdo corporativo.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "El fracaso en las negociaciones de compra y la consecuente pérdida de valor estimado causaron un fuerte desplome. Las noticias sobre caídas acumuladas del 45% merman la confianza de los participantes del mercado. Todo indica que el precio continuará bajo presión bajista en el corto plazo."
+      "noticias_prediccion": "El fracaso en las negociaciones corporativas provocó una fuerte caída de la acción a mínimos de cinco años y una rebaja en su valor estimado. Se anticipa que el precio continúe bajo presión o con tendencia bajista en los próximos días. Esta visión es el resultado directo de la información provista en los titulares."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "momentum",
+      "direccion": "short",
+      "confianza": "alta",
+      "entrada": 143.02,
+      "stop_loss": 154.46,
+      "objetivo": 120.14,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio se movió -15.34% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
       "ticker": "FRHC",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 143.02,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -2779,10 +2779,15 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 143.02
         }
       ],
       "noticias": [
+        {
+          "titulo": "Kazakhstan's Freedom Holding says chip deal with Nvidia on track",
+          "link": "https://finance.yahoo.com/technology/ai/articles/kazakhstans-freedom-holding-says-chip-115849826.html",
+          "fuente": "Reuters"
+        },
         {
           "titulo": "This billionaire became president of world chess 10 weeks ago. The SEC just charged him with a $4 billion stock fraud",
           "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-became-president-world-chess-215527101.html",
@@ -2802,31 +2807,26 @@
           "titulo": "Market Chatter: Freedom Holding CEO Sees Chance of Reaching Agreement With SEC on Fraud Case",
           "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-freedom-holding-ceo-095451407.html",
           "fuente": "MT Newswires"
-        },
-        {
-          "titulo": "Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know",
-          "link": "https://www.fool.com/investing/2026/12/05/freedom-holding-stock-just-crashed-25-after-an-sec-lawsuit-here-s-what-shareholders-need-to-know/",
-          "fuente": "Motley Fool"
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "Cargos regulatorios por fraude masivo provocaron el desplome de la acción.",
+      "noticias_resumen": "Graves acusaciones de fraude financiero por parte de la SEC impactan negativamente la acción.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "La acusación de la SEC contra su directiva por un supuesto fraude de 4.000 millones de dólares causó un desplome del 25%. Las acciones judiciales de esta magnitud suelen provocar pánico y liquidación continua de posiciones. El escenario más probable es que el valor mantenga una marcada tendencia a la baja."
+      "noticias_prediccion": "Los titulares sobre una demanda de la SEC por fraude multimillonario han generado gran alarma e provocado un desplome en las acciones. A pesar de los intentos de la gerencia por negociar, el ambiente pesimista podría mantener la tendencia bajista en el corto plazo. Esto es un resumen de la situación noticiosa y no una certeza."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "momentum",
+      "direccion": "short",
+      "confianza": "alta",
+      "entrada": 35.76,
+      "stop_loss": 38.62,
+      "objetivo": 30.04,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio se movió -10.89% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
       "ticker": "BHF",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 35.76,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -2946,10 +2946,15 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 35.76
         }
       ],
       "noticias": [
+        {
+          "titulo": "Brighthouse Financial (BHF) Falls to 5-Year Low After This Painful Surprise",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-falls-5-032257665.html",
+          "fuente": "Insider Monkey"
+        },
         {
           "titulo": "Brighthouse Financial (BHF) Stock Looks Discounted After A 45% Slide",
           "link": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-stock-looks-001740086.html",
@@ -2969,17 +2974,12 @@
           "titulo": "Why Brighthouse Financial Plunged Today",
           "link": "https://www.fool.com/investing/2026/12/07/why-brighthouse-financial-plunged-today/",
           "fuente": "Motley Fool"
-        },
-        {
-          "titulo": "CSIQ, BHF Stocks Crash To New Multi-Year Lows – Here’s What Investors Are Watching",
-          "link": "https://stocktwits.com/news-articles/markets/equity/csiq-bhf-stocks-crash-to-new-multi-year-lows-here-s-what-investors-are-watching/cN5WpjHR9Mw",
-          "fuente": "Stocktwits"
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "El colapso del acuerdo de adquisición castiga fuertemente la cotización.",
+      "noticias_resumen": "Caída a mínimos de cinco años debido al colapso de una transacción clave y dudas sobre su valor.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "La cancelación del acuerdo estratégico y el riesgo sobre el valor real de la firma causaron un desplome del 45% hacia nuevos mínimos. La incertidumbre sobre el futuro de la empresa genera una fuerte presión vendedora. La lectura de noticias apunta a que la acción seguirá con tendencia bajista en los próximos días."
+      "noticias_prediccion": "La ruptura del acuerdo estratégico desató una fuerte pérdida de confianza y llevó a la acción a cotizar en mínimos de varios años. Ante este escenario, es probable que la cotización mantenga una trayectoria bajista en los próximos días. La predicción se fundamenta estrictamente en los titulares expuestos."
     },
     {
       "hay_señal": false,
@@ -2990,10 +2990,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "XE",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 7.41,
       "historial_precios": [
         {
           "fecha": "2026-10-26",
@@ -3113,10 +3113,15 @@
         },
         {
           "fecha": "2026-12-07",
-          "cierre": NaN
+          "cierre": 7.41
         }
       ],
       "noticias": [
+        {
+          "titulo": "X-Energy (XE) Stock Just Lost Its Momentum. Here’s Why",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-stock-just-032604839.html",
+          "fuente": "Insider Monkey"
+        },
         {
           "titulo": "LEU Stock On Track For Worst Day In Six Months As Faster Uranium Enrichment Buildout Raises Costs",
           "link": "https://stocktwits.com/news-articles/markets/equity/leu-stock-on-track-for-worst-day-in-six-months-as-faster-uranium-enrichment-buildout-raises-costs/cN5WtF6R9Mz",
@@ -3136,17 +3141,12 @@
           "titulo": "Top 3 Nuclear Power Stocks To Watch In November 2026",
           "link": "https://finance.yahoo.com/energy/articles/top-3-nuclear-power-stocks-171051569.html",
           "fuente": "Simply Wall St."
-        },
-        {
-          "titulo": "Energy Fuels vs. Centrus Energy: Which Uranium Stock Has The Edge Now?",
-          "link": "https://finance.yahoo.com/energy/articles/energy-fuels-vs-centrus-energy-131600993.html",
-          "fuente": "Zacks"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Un hito regulatorio histórico en energía nuclear brinda un fuerte impulso.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La obtención del primer permiso de construcción de su tipo en casi 60 años representa un logro clave para la compañía. A pesar de cotizar lejos de sus máximos, la noticia positiva atrae la atención de compradores. Es probable que la acción experimente un movimiento a la baja ajustado o un rebote alcista en el corto plazo."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "Logro histórico en permisos nucleares contrarrestado por la pérdida reciente de impulso en el mercado.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "Por un lado se destaca un avance regulatorio sin precedentes en décadas, pero por otro se señala que la acción ha perdido fuerza y cotiza muy por debajo de sus máximos. Esta mezcla de noticias buenas y cautelosas podría derivar en un comportamiento lateral a corto plazo. Es importante considerar que esto es solo una lectura de titulares."
     }
   ]
 }
