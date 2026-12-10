@@ -1,24 +1,20 @@
 {
-  "actualizado": "2026-12-10T04:02:34.063713+00:00",
+  "actualizado": "2026-12-10T20:45:14.153158+00:00",
   "resultados": [
     {
-      "hay_señal": true,
-      "tipo_setup": "pullback",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 352.27,
-      "stop_loss": 341.31,
-      "objetivo": 374.19,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "La tendencia de fondo es alcista (media de 20 días por encima de la de 50) y el precio retrocedió hasta esa media sin romper la estructura.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "AAPL",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": 352.27,
+      "precio_al_momento_del_analisis": 342.3,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 343.57
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 348.65
@@ -134,39 +130,43 @@
         {
           "fecha": "2026-12-09",
           "cierre": 352.27
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 342.3
         }
       ],
       "noticias": [
         {
-          "titulo": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html",
-          "fuente": "Insider Monkey"
+          "titulo": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+          "link": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html",
+          "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html",
-          "fuente": "Insider Monkey"
+          "titulo": "How the Fed just crushed the stock market",
+          "link": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
+          "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html",
-          "fuente": "Insider Monkey"
+          "titulo": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html",
+          "fuente": "GuruFocus.com"
         },
         {
-          "titulo": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
-          "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html",
-          "fuente": "Insider Monkey"
+          "titulo": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+          "link": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/",
+          "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-224809852.html",
-          "fuente": "Insider Monkey"
+          "titulo": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html",
+          "fuente": "Benzinga"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Apple sigue atrayendo a inversores multimillonarios a pesar de cotizar con una valuación elevada.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El interés continuo de grandes capitales sugiere un respaldo favorable para la acción en los próximos días. Sin embargo, su precio elevado podría limitar compras agresivas de corto plazo. Recuerda que esto es solo una interpretación de las noticias y no una certeza."
+      "noticias_sentimiento": "negativo",
+      "noticias_resumen": "Las noticias destacan presiones de la Reserva Federal, mayor competencia en inteligencia artificial y ventas de acciones por parte de allegados.",
+      "noticias_perspectiva": "bajista",
+      "noticias_prediccion": "Dado el contexto de cautela macroeconómica y la competencia directa reportada por parte de Amazon, la cotización de Apple podría continuar bajo presión en el corto plazo. Cabe recordar que este escenario se basa exclusivamente en los titulares recientes y no constituye una certeza de mercado."
     },
     {
       "hay_señal": false,
@@ -180,12 +180,8 @@
       "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "MSFT",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": 457.89,
+      "precio_al_momento_del_analisis": 442.27,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 529.99
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 529.12
@@ -301,39 +297,43 @@
         {
           "fecha": "2026-12-09",
           "cierre": 457.89
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 442.27
         }
       ],
       "noticias": [
         {
-          "titulo": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
-          "link": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html",
+          "titulo": "I’m 58, Took Microsoft’s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
+          "link": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/",
+          "fuente": "24/7 Wall St."
+        },
+        {
+          "titulo": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+          "link": "https://www.investors.com/research/ibd-stock-analysis/aramark-armk-stock-joins-nvidia-amazon-fortune-aiq-75/?src=A00220&yptr=yahoo",
+          "fuente": "Investor's Business Daily"
+        },
+        {
+          "titulo": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+          "link": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/",
+          "fuente": "24/7 Wall St."
+        },
+        {
+          "titulo": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+          "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
           "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "Investors are bailing on Marvell, but its CEO isn't",
-          "link": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt",
-          "fuente": "TheStreet"
-        },
-        {
-          "titulo": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-          "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
-          "fuente": "Simply Wall St."
-        },
-        {
-          "titulo": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html",
-          "fuente": "Simply Wall St."
-        },
-        {
-          "titulo": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
-          "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "fuente": "MarketBeat"
+          "titulo": "Musk Says the Data Center Debt Crisis Is “Already Here.” That’s Bad News for CoreWeave and Nebius",
+          "link": "https://www.tikr.com/blog/musk-says-the-data-center-debt-crisis-is-already-here-thats-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261210-422p45hf",
+          "fuente": "TIKR"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "El crecimiento multiplicado por ocho en el despliegue de Copilot demuestra un fuerte impulso en inteligencia artificial.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La aceleración en la adopción corporativa de sus herramientas de IA impulsa el entusiasmo de los inversores. Por ello, el precio podría inclinarse al alza en el corto plazo. Es importante considerar que los titulares reflejan tendencias del momento y no un resultado garantizado."
+      "noticias_sentimiento": "negativo",
+      "noticias_resumen": "La acción se ve afectada por una ola de ventas masivas en el mercado y preocupaciones sobre la deuda en centros de datos.",
+      "noticias_perspectiva": "bajista",
+      "noticias_prediccion": "El pesimismo generalizado en Wall Street y las alertas sobre el sector de infraestructura de datos podrían arrastrar el precio hacia abajo en los próximos días. Esta perspectiva es solo una interpretación de las noticias y no una garantía de comportamiento."
     },
     {
       "hay_señal": false,
@@ -347,12 +347,8 @@
       "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "NVDA",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": 132.82,
+      "precio_al_momento_del_analisis": 126.7,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 215.04
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 213.32
@@ -468,39 +464,43 @@
         {
           "fecha": "2026-12-09",
           "cierre": 132.82
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 126.7
         }
       ],
       "noticias": [
         {
-          "titulo": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-          "link": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
+          "titulo": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
+          "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
           "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations",
-          "link": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html",
+          "titulo": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+          "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+          "fuente": "Yahoo Finance"
+        },
+        {
+          "titulo": "Amodei named Time's Person of the Year & sorting out new economic data and rate hikes",
+          "link": "https://finance.yahoo.com/video/amodei-named-times-person-of-the-year--sorting-out-new-economic-data-and-rate-hikes-184418067.html",
           "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-          "link": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html",
+          "titulo": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+          "link": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
+          "fuente": "Yahoo Finance"
+        },
+        {
+          "titulo": "Key takeaways from Nvidia's delayed 10-Q SEC filing",
+          "link": "https://finance.yahoo.com/video/key-takeaways-from-nvidias-delayed-10-q-sec-filing-154641972.html",
           "fuente": "Yahoo Finance Video"
-        },
-        {
-          "titulo": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
-          "link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
-          "fuente": "Yahoo Finance"
-        },
-        {
-          "titulo": "How Nvidia's chips move across the world",
-          "link": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
-          "fuente": "Yahoo Finance"
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "La compañía enfrenta investigaciones, demandas judiciales por valores y la reducción del salario de su director ejecutivo.",
+      "noticias_resumen": "Caídas a mínimos recientes, mayores controles de exportación y demoras en reportes oficiales debilitan el optimismo sobre el papel.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "Los problemas legales reportados y el retraso en sus informes regulatorios generan desconfianza e incertidumbre. Esto podría presionar el valor de la acción a la baja en los próximos días. Esta estimación proviene estrictamente de las noticias publicadas y no constituye una verdad absoluta."
+      "noticias_prediccion": "Con descensos acumulados del 30% en un mes y restricciones comerciales en debate, la tendencia inmediata apunta a una posible continuidad a la baja. Es fundamental entender que esta lectura surge de la prensa actual y no es una verdad absoluta."
     },
     {
       "hay_señal": false,
@@ -514,12 +514,8 @@
       "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "JPM",
       "sector": "Finanzas",
-      "precio_al_momento_del_analisis": 312.69,
+      "precio_al_momento_del_analisis": 303.93,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 339.3
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 343.58
@@ -635,58 +631,58 @@
         {
           "fecha": "2026-12-09",
           "cierre": 312.69
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 303.93
         }
       ],
       "noticias": [
         {
-          "titulo": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
-          "link": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html",
+          "titulo": "A few of the shocking numbers from JPMorgan's sports-betting report",
+          "link": "https://finance.yahoo.com/video/a-few-of-the-shocking-numbers-from-jpmorgans-sports-betting-report-161944789.html",
           "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-          "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?siteid=yhoof2&yptr=yahoo",
-          "fuente": "The Wall Street Journal"
+          "titulo": "The wave of cyberattack news may lull the public into a sense of security: BofA",
+          "link": "https://finance.yahoo.com/technology/article/the-wave-of-cyberattack-news-may-lull-the-public-into-a-sense-of-security-bofa-110000309.html",
+          "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "How Bank of America’s Message to Wall Street Fell Flat",
-          "link": "https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508?siteid=yhoof2&yptr=yahoo",
-          "fuente": "Barrons.com"
+          "titulo": "JPMorgan Issues Stark Warning on UPS Stock for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-issues-stark-warning-ups-202353594.html",
+          "fuente": "GuruFocus.com"
         },
         {
-          "titulo": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
-          "link": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/",
-          "fuente": "NY Post"
+          "titulo": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
+          "link": "https://beincrypto.com/jpmorgan-2027-outlook-gold-bitcoin/",
+          "fuente": "BeInCrypto"
         },
         {
-          "titulo": "84% Upside for Broadcom? JPMorgan Thinks So, and Here’s How",
-          "link": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3",
-          "fuente": "TIKR"
+          "titulo": "JP Morgan unveils plans to build London ‘glass pyramid’",
+          "link": "https://www.telegraph.co.uk/business/2026/12/10/jp-morgan-unveils-plans-to-build-london-glass-pyramid/",
+          "fuente": "The Telegraph"
         }
       ],
       "noticias_sentimiento": "neutral",
-      "noticias_resumen": "La prensa destaca la salida de un veterano con un abultado bono y análisis sobre el mercado en general.",
+      "noticias_resumen": "Se observan noticias divididas entre planes de expansión de infraestructura e informes cautelosos sobre activos como Bitcoin y UPS.",
       "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "Al no haber catalizadores financieros directos y claros sobre el negocio propio en los titulares, la cotización podría mantenerse estable. Se prevé un movimiento lateral en el corto plazo a la espera de noticias más contundentes. Ten en cuenta que esto es solo una lectura informativa."
+      "noticias_prediccion": "La falta de un catalizador claro y la mezcla de advertencias con proyectos corporativos sugieren un movimiento sin rumbo definido a corto plazo. Es importante considerar que este análisis se limita a los titulares del día."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "hay_señal": true,
+      "tipo_setup": "pullback",
+      "direccion": "long",
+      "confianza": "media",
+      "entrada": 430.1,
+      "stop_loss": 411.17,
+      "objetivo": 467.96,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "La tendencia de fondo es alcista (media de 20 días por encima de la de 50) y el precio retrocedió hasta esa media sin romper la estructura.",
       "ticker": "V",
       "sector": "Finanzas",
-      "precio_al_momento_del_analisis": 439.72,
+      "precio_al_momento_del_analisis": 430.1,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 399.86
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 409.78
@@ -802,39 +798,43 @@
         {
           "fecha": "2026-12-09",
           "cierre": 439.72
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 430.1
         }
       ],
       "noticias": [
         {
-          "titulo": "EU institutions agree on legal framework for digital euro",
-          "link": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
-          "fuente": "Reuters"
+          "titulo": "AI to Reshape Corporate Cybersecurity Spending as Automated Threats Surge",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-reshape-corporate-cybersecurity-spending-183227511.html",
+          "fuente": "MT Newswires"
         },
         {
-          "titulo": "Here’s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html",
-          "fuente": "Insider Monkey"
+          "titulo": "Affirm, Visa Among Payment Companies Poised for Growth in 2027, BofA Says",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/affirm-visa-among-payment-companies-155713886.html",
+          "fuente": "MT Newswires"
         },
         {
-          "titulo": "Visa (V) Stock Looks Near Fair Value Today",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html",
-          "fuente": "Simply Wall St."
+          "titulo": "Europe Wants Its Own Way to Pay",
+          "link": "https://app.moby.co/home/news/news-europe-wants-its-own-way-to-pay?utm_source=yahoo_finance&utm_medium=rss",
+          "fuente": "Moby"
         },
         {
-          "titulo": "Visa (V) Powers New AI Agent Payments Layer",
-          "link": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html",
-          "fuente": "Simply Wall St."
+          "titulo": "A Fintech VC Says AI and Stablecoins Make “a Perfect Storm” for Incumbents. Bad Sign for JPMorgan and Visa?",
+          "link": "https://www.tikr.com/blog/a-fintech-vc-says-ai-and-stablecoins-make-a-perfect-storm-for-incumbents-bad-sign-for-jpmorgan-and-visa?ref=yahoofinance&tlnk=yf-261210-3qfhg373",
+          "fuente": "TIKR"
         },
         {
-          "titulo": "Visa CEO rips card rate cap idea",
-          "link": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
-          "fuente": "Payments Dive"
+          "titulo": "Which Dates Could Move Mastercard Stock The Most?",
+          "link": "https://www.trefis.com/stock/ma/articles/633602/which-dates-could-move-mastercard-stock-the-most/2026-12-10",
+          "fuente": "Trefis"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Destaca la confianza de inversores reconocidos e innovaciones tecnológicas en su plataforma de pagos.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El respaldo de grandes fondos y el desarrollo de tecnologías de pago con IA brindan una perspectiva favorable. Esto podría impulsar suavemente el precio hacia arriba en las próximas jornadas. Recuerda que no representa una recomendación ni un hecho seguro."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "Las previsiones favorables de crecimiento para 2027 se cruzan con temores de competencia tecnológica en pagos.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "El mercado parece equilibrar las proyecciones positivas de analistas con los riesgos de disrupción provenientes de la inteligencia artificial y las monedas estables. Este pronóstico refleja únicamente el flujo informativo reciente y no es una certeza."
     },
     {
       "hay_señal": false,
@@ -848,12 +848,8 @@
       "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "XOM",
       "sector": "Energía",
-      "precio_al_momento_del_analisis": 163.31,
+      "precio_al_momento_del_analisis": 161.32,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 180.88
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 182.14
@@ -969,39 +965,43 @@
         {
           "fecha": "2026-12-09",
           "cierre": 163.31
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 161.32
         }
       ],
       "noticias": [
         {
-          "titulo": "Scott Bessent's Iran Warning Puts Oil Investors on Alert",
-          "link": "https://finance.yahoo.com/energy/articles/scott-bessents-iran-warning-puts-195919571.html",
-          "fuente": "GuruFocus.com"
+          "titulo": "ExxonMobil Holdings (XOM) Wins Guyana Approval For New Border Offshore Block",
+          "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-wins-guyana-141142872.html",
+          "fuente": "Simply Wall St."
         },
         {
-          "titulo": "TotalEnergies Advances Papua LNG With 15-Year Marubeni Supply Deal",
-          "link": "https://finance.yahoo.com/energy/articles/totalenergies-advances-papua-lng-15-144900893.html",
+          "titulo": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations?",
+          "link": "https://finance.yahoo.com/energy/articles/oil-prices-stay-high-boost-134000789.html",
           "fuente": "Zacks"
         },
         {
-          "titulo": "Energy ETFs to Watch as Qatar Loses $20B in Hormuz War",
-          "link": "https://finance.yahoo.com/energy/articles/energy-etfs-watch-qatar-loses-143400949.html",
+          "titulo": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+          "link": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/",
+          "fuente": "24/7 Wall St."
+        },
+        {
+          "titulo": "BP Stock Trades at a Discount: A Buying Opportunity or a Value Trap?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bp-stock-trades-discount-buying-131500537.html",
           "fuente": "Zacks"
         },
         {
-          "titulo": "ExxonMobil Weighs Cepu Block Exit as Pertamina Eyes its Stake",
-          "link": "https://finance.yahoo.com/energy/articles/exxonmobil-weighs-cepu-block-exit-141500670.html",
-          "fuente": "Zacks"
-        },
-        {
-          "titulo": "ConocoPhillips Stock Rallies 41% in a Year: Is It Time to Buy?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-stock-rallies-41-time-141400782.html",
-          "fuente": "Zacks"
+          "titulo": "Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for Its Dividend",
+          "link": "https://247wallst.com/investing/2026/12/10/chevron-plans-to-spend-up-to-19-5-billion-in-2027-and-still-has-room-for-its-dividend/",
+          "fuente": "24/7 Wall St."
         }
       ],
-      "noticias_sentimiento": "neutral",
-      "noticias_resumen": "Evalúa salir de un bloque petrolero en Indonesia mientras el sector energético atraviesa tensiones internacionales.",
-      "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "La reorganización de sus activos frente a un entorno geopolítico convulso genera cautela entre los operadores. Por esta razón, el precio podría fluctuar dentro de un rango lateral sin una dirección fija inmediata. Esta apreciación surge únicamente de la revisión de titulares."
+      "noticias_sentimiento": "positivo",
+      "noticias_resumen": "La aprobación de nuevos proyectos offshore en Guyana y los elevados precios del crudo respaldan el optimismo.",
+      "noticias_perspectiva": "alcista",
+      "noticias_prediccion": "El avance en la adjudicación de bloques petroleros y la solidez en el precio del petróleo sugieren un impulso favorable para el precio de la acción en los próximos días. Hay que tener en cuenta que esta estimación no garantiza ganancias futuras."
     },
     {
       "hay_señal": false,
@@ -1015,12 +1015,8 @@
       "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "CVX",
       "sector": "Energía",
-      "precio_al_momento_del_analisis": 212.37,
+      "precio_al_momento_del_analisis": 210.46,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 227.31
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 229.55
@@ -1136,58 +1132,58 @@
         {
           "fecha": "2026-12-09",
           "cierre": 212.37
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 210.46
         }
       ],
       "noticias": [
         {
-          "titulo": "Blackstone Sees AI Spending Boosting 2027 Outlook, but Higher Rates Loom Large",
-          "link": "https://www.marketbeat.com/instant-alerts/event-blackstone-sees-ai-spending-boosting-2027-outlook-but-higher-rates-loom-large-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "fuente": "MarketBeat"
+          "titulo": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
+          "link": "https://finance.yahoo.com/markets/article/oil-and-gas-industry-reaps-1-trillion-windfall-from-iran-war-wood-mackenzie-says-192447514.html",
+          "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "Chevron Plans to Hold Its Permian Output Flat Through the 2030s",
-          "link": "https://finance.yahoo.com/energy/articles/chevron-plans-hold-permian-output-000000981.html",
-          "fuente": "Oilprice.com"
+          "titulo": "Has XLE Grown Too Big? What Trimming Costs",
+          "link": "https://www.trefis.com/stock/xle/articles/633805/has-the-xle-etf-grown-too-big-what-trimming-costs/2026-12-10",
+          "fuente": "Trefis"
         },
         {
-          "titulo": "EOG's Solid Balance Sheet Shields It From Oil Market Uncertainty",
-          "link": "https://finance.yahoo.com/energy/articles/eogs-solid-balance-sheet-shields-145100510.html",
-          "fuente": "Zacks"
+          "titulo": "Forget Exxon and Chevron. This Group of Energy Stocks is Crushing Them.",
+          "link": "https://www.fool.com/investing/2026/12/10/forget-exxon-and-chevron-this-group-of-energy-stocks-is-crushing-them/",
+          "fuente": "Motley Fool"
         },
         {
-          "titulo": "Energy ETFs to Watch as Qatar Loses $20B in Hormuz War",
-          "link": "https://finance.yahoo.com/energy/articles/energy-etfs-watch-qatar-loses-143400949.html",
-          "fuente": "Zacks"
+          "titulo": "Chevron CEO sends stark warning about future fuel prices",
+          "link": "https://www.thestreet.com/investing/stocks/cvx-chevron-ceo-wirth-warns-fragile-energy-markets-could-pressure-fuel-prices",
+          "fuente": "TheStreet"
         },
         {
-          "titulo": "Chevron Corporation (CVX) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-corporation-cvx-attracting-investor-130006393.html",
+          "titulo": "BP Stock Trades at a Discount: A Buying Opportunity or a Value Trap?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bp-stock-trades-discount-buying-131500537.html",
           "fuente": "Zacks"
         }
       ],
       "noticias_sentimiento": "neutral",
-      "noticias_resumen": "Planea mantener estable su producción en Permian hasta 2030 mientras capta la atención del mercado.",
+      "noticias_resumen": "Las elevadas ganancias del sector se ven empañadas por advertencias de su propio CEO sobre el coste de los combustibles.",
       "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "Su estrategia de producción constante sugiere estabilidad, lo cual modera la volatilidad a corto plazo. Es probable que la cotización mantenga un comportamiento lateral en los próximos días. Es un análisis basado de forma exclusiva en la información periodística."
+      "noticias_prediccion": "Aunque el contexto bélico y de precios favorece al sector, las cautelosas declaraciones de la gerencia sobre el futuro podrían estancar la cotización de forma lateral. Esta lectura depende enteramente de las noticias publicadas."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "pullback",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 257.55,
-      "stop_loss": 250.42,
-      "objetivo": 271.81,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "La tendencia de fondo es alcista (media de 20 días por encima de la de 50) y el precio retrocedió hasta esa media sin romper la estructura.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "AMZN",
       "sector": "Consumo",
-      "precio_al_momento_del_analisis": 257.55,
+      "precio_al_momento_del_analisis": 249.96,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 254.6
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 243.79
@@ -1303,58 +1299,58 @@
         {
           "fecha": "2026-12-09",
           "cierre": 257.55
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 249.96
         }
       ],
       "noticias": [
         {
-          "titulo": "Fortinet (FTNT) Unveils New AI Security Tools For Cloud Workloads",
-          "link": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveils-ai-security-031240551.html",
-          "fuente": "Simply Wall St."
+          "titulo": "Can Amazon afford to play hardball with New York City?",
+          "link": "https://finance.yahoo.com/video/can-amazon-afford-to-play-hardball-with-new-york-city-195404531.html",
+          "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "Tech giant that warned about your passwords now sells the fix",
-          "link": "https://www.thestreet.com/technology/ibm-aws-quantum-encryption-fix",
-          "fuente": "TheStreet"
+          "titulo": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
+          "link": "https://finance.yahoo.com/markets/article/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill-183825979.html",
+          "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "Amazon's latest grocery move puts Walmart and Costco on notice",
-          "link": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition",
-          "fuente": "TheStreet"
+          "titulo": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+          "link": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html",
+          "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "Is Amazon Stock a Buy After AWS re:Invent?",
-          "link": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/",
-          "fuente": "Motley Fool"
+          "titulo": "Amazon plans to launch portable AI gadgets in 2027",
+          "link": "https://finance.yahoo.com/technology/article/amazon-plans-to-launch-portable-ai-gadgets-in-2027-150941565.html",
+          "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head",
-          "link": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?siteid=yhoof2&yptr=yahoo",
-          "fuente": "The Wall Street Journal"
+          "titulo": "NYC Mayor Mamdani takes aim at Amazon's delivery operations",
+          "link": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-aim-at-amazons-delivery-operations-144209105.html",
+          "fuente": "Yahoo Finance Video"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Sus nuevos movimientos en el sector de supermercados y el balance tras el evento de AWS generan optimismo.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El avance sobre competidores tradicionales y la innovación en servicios en la nube favorecen la confianza del mercado. La cotización podría mostrar un sesgo alcista en el corto plazo a partir de estas noticias. Ten presente que los titulares no garantizan rendimientos futuros."
+      "noticias_sentimiento": "negativo",
+      "noticias_resumen": "Tensiones políticas con el gobierno de Nueva York y dificultades operativas en su proyecto satelital empañan el panorama.",
+      "noticias_perspectiva": "bajista",
+      "noticias_prediccion": "Las presiones regulatorias locales sobre sus trabajadores de entrega y la dura competencia espacial podrían generar cautela entre los inversores a corto plazo. Recuerda que esto se deduce de titulares y no constituye una garantía."
     },
     {
       "hay_señal": true,
       "tipo_setup": "pullback",
       "direccion": "long",
-      "confianza": "alta",
-      "entrada": 96.08,
-      "stop_loss": 93.6,
-      "objetivo": 101.04,
+      "confianza": "media",
+      "entrada": 94.93,
+      "stop_loss": 93.49,
+      "objetivo": 97.81,
       "ratio_riesgo_beneficio": 2.0,
       "razon": "La tendencia de fondo es alcista (media de 20 días por encima de la de 50) y el precio retrocedió hasta esa media sin romper la estructura.",
       "ticker": "KO",
       "sector": "Consumo",
-      "precio_al_momento_del_analisis": 96.08,
+      "precio_al_momento_del_analisis": 94.93,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 91.22
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 92.31
@@ -1470,39 +1466,43 @@
         {
           "fecha": "2026-12-09",
           "cierre": 96.08
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 94.93
         }
       ],
       "noticias": [
         {
-          "titulo": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
-          "link": "https://247wallst.com/personal-finance/2026/12/09/shell-inherit-400000-from-her-mother-at-60-heres-the-monthly-dividend-paycheck-it-can-add-without-touching-the-principal/",
+          "titulo": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html",
+          "fuente": "MT Newswires"
+        },
+        {
+          "titulo": "Berkshire Hathaway’s Chairman Howard Buffett Just Joined Coca-Cola’s Board",
+          "link": "https://247wallst.com/investing/2026/12/10/berkshire-hathaways-chairman-howard-buffett-just-joined-coca-colas-board/",
           "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
-          "link": "https://www.fool.com/investing/2026/12/09/here-s-how-much-income-usd10-000-in-coca-cola-stock-pays-each-year/",
-          "fuente": "Motley Fool"
+          "titulo": "European Stocks Close Sharply Lower Thursday Following US Rate Hike; German Inflation Slows Again",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-sharply-lower-165906313.html",
+          "fuente": "MT Newswires"
         },
         {
-          "titulo": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
-          "link": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/",
+          "titulo": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
+          "link": "https://247wallst.com/personal-finance/2026/12/10/when-one-social-security-check-stops-the-350000-dividend-portfolio-that-can-replace-the-smaller-check-a-widow-loses/",
           "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
-          "link": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/",
+          "titulo": "Gifting Dividend Stocks to Grandchildren: What to Know Before the Holidays",
+          "link": "https://247wallst.com/investing/2026/12/10/gifting-dividend-stocks-to-grandchildren-what-to-know-before-the-holidays/",
           "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
-          "link": "https://www.investors.com/news/dow-jones-stocks-turn-breakouts-into-stellar-gains/?src=A00220&yptr=yahoo",
-          "fuente": "Investor's Business Daily"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "La acción se destaca por superar a sectores tecnológicos y mantenerse como una fuente sólida de dividendos.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El interés por activos estables y pagadores de dividendos mantiene un tono positivo alrededor de la empresa. Esto podría favorecer un movimiento moderadamente alcista en los próximos días. Esta visión es solo una deducción de la cobertura de prensa disponible."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "La llegada de un nuevo miembro a la junta directiva y el atractivo de sus dividendos amortiguan el impacto de las caídas generales del mercado.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "Su perfil defensivo frente a la subida de tasas debería ayudar a estabilizar el precio en los próximos días sin grandes sobresaltos. Esta conclusión es una simple interpretación mediática y no un hecho seguro."
     },
     {
       "hay_señal": false,
@@ -1516,12 +1516,8 @@
       "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "SPY",
       "sector": "Índices",
-      "precio_al_momento_del_analisis": 724.75,
+      "precio_al_momento_del_analisis": 705.74,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 772.31
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 769.36
@@ -1637,39 +1633,43 @@
         {
           "fecha": "2026-12-09",
           "cierre": 724.75
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 705.74
         }
       ],
       "noticias": [
         {
-          "titulo": "ETF League Tables: $6B in Outflows Hit SPDR ETFs",
-          "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-6b-outflows-hit-spdr-etfs?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-          "fuente": "etf.com"
+          "titulo": "A Government Shutdown Could Start Friday Night. Here’s What It Means for Your Stocks",
+          "link": "https://247wallst.com/investing/2026/12/10/a-government-shutdown-could-start-friday-night-heres-what-it-means-for-your-stocks/",
+          "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Was JEPI's Calm 2022 Worth About $242,000?",
-          "link": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09",
+          "titulo": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment",
+          "link": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/",
+          "fuente": "24/7 Wall St."
+        },
+        {
+          "titulo": "Lump Sum Vs. Dollar Cost Averaging: What History Says",
+          "link": "https://www.trefis.com/stock/spy/articles/633804/lump-sum-vs-dollar-cost-averaging-what-history-says/2026-12-10",
           "fuente": "Trefis"
         },
         {
-          "titulo": "Michael Platt’s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here’s Why Options Make That Number Misleading.",
-          "link": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/",
+          "titulo": "ADP Has Raised Its Dividend for 52 Straight Years. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+          "link": "https://247wallst.com/investing/2026/12/10/adp-has-raised-its-dividend-for-52-straight-years-heres-what-1000-invested-10-years-ago-is-worth-today/",
           "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
-          "link": "https://247wallst.com/investing/2026/12/09/warren-buffett-never-touched-his-american-express-stock-since-1995-heres-what-10000-invested-25-years-ago-is-worth-today/",
-          "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
-          "link": "https://247wallst.com/investing/2026/12/09/jim-cramer-says-the-feds-rate-hike-is-not-going-to-work/",
+          "titulo": "Jim Cramer Changes His Tune on the Fed’s Rate Hike: “Short-Term Pain, Long-Term Gain”",
+          "link": "https://247wallst.com/investing/2026/12/10/jim-cramer-changes-his-tune-on-the-feds-rate-hike-short-term-pain-long-term-gain/",
           "fuente": "24/7 Wall St."
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "El fondo registra salidas de capital por 6.000 millones de dólares en medio de preocupaciones por las tasas de interés.",
+      "noticias_resumen": "La amenaza de un cierre del gobierno de EE. UU. y las subidas de tasas por parte de la Fed merman la confianza general del mercado.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "El retiro masivo de fondos y el temor a mayores ajustes monetarios suelen restar fuerza al mercado en general. Es posible que el valor del activo busque niveles inferiores en el corto plazo. Recuerda que este pronóstico depende solo de las noticias y no es infalible."
+      "noticias_prediccion": "El ambiente macroeconómico adverso e incierto podría provocar jornadas de retrocesos para el fondo de mercado amplio. Ten presente que esta previsión es un análisis de noticias y no representa certeza financiera."
     },
     {
       "hay_señal": false,
@@ -1683,12 +1683,8 @@
       "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "QQQ",
       "sector": "Índices",
-      "precio_al_momento_del_analisis": 653.69,
+      "precio_al_momento_del_analisis": 635.47,
       "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 725.61
-        },
         {
           "fecha": "2026-10-29",
           "cierre": 715.34
@@ -1804,1375 +1800,1379 @@
         {
           "fecha": "2026-12-09",
           "cierre": 653.69
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 635.47
         }
       ],
       "noticias": [
         {
-          "titulo": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/?src=A00220&yptr=yahoo",
-          "fuente": "Investor's Business Daily"
-        },
-        {
-          "titulo": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
-          "fuente": "MT Newswires"
-        },
-        {
-          "titulo": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
-          "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/",
+          "titulo": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment",
+          "link": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/",
           "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-          "link": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/",
+          "titulo": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
+          "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181635010.html",
+          "fuente": "MT Newswires"
+        },
+        {
+          "titulo": "Own the iShares Telecom ETF? Ciena’s 11% Plunge Just Hit About 2.6% of Your Fund",
+          "link": "https://247wallst.com/investing/etf/2026/12/10/own-the-ishares-telecom-etf-cienas-11-plunge-just-hit-about-2-6-of-your-fund/",
           "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Fed Expected to Hike Rates +25bps Today",
-          "link": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-rates-25bps-142200963.html",
-          "fuente": "Zacks"
-        }
-      ],
-      "noticias_sentimiento": "neutral",
-      "noticias_resumen": "El índice muestra señales mixtas ante el posible cierre de gobierno en EE. UU. y la subida de tasas de la Reserva Federal.",
-      "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "El choque entre rebotes de precios y riesgos macroeconómicos genera indecisión en los inversores. Por ello, la acción podría cotizar de forma lateral a corto plazo a la espera de definiciones políticas y económicas. Es una interpretación periodística y no una certeza."
-    },
-    {
-      "hay_señal": true,
-      "tipo_setup": "ruptura",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 80.38,
-      "stop_loss": 73.95,
-      "objetivo": 93.24,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 8.6x el promedio, lo que sugiere que compradores fuertes están entrando.",
-      "ticker": "MBX",
-      "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 80.38,
-      "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 54.16
-        },
-        {
-          "fecha": "2026-10-29",
-          "cierre": 54.54
-        },
-        {
-          "fecha": "2026-10-30",
-          "cierre": 55.87
-        },
-        {
-          "fecha": "2026-11-02",
-          "cierre": 54.4
-        },
-        {
-          "fecha": "2026-11-03",
-          "cierre": 55.0
-        },
-        {
-          "fecha": "2026-11-04",
-          "cierre": 52.48
-        },
-        {
-          "fecha": "2026-11-05",
-          "cierre": 48.46
-        },
-        {
-          "fecha": "2026-11-06",
-          "cierre": 51.35
-        },
-        {
-          "fecha": "2026-11-09",
-          "cierre": 54.06
-        },
-        {
-          "fecha": "2026-11-10",
-          "cierre": 56.33
-        },
-        {
-          "fecha": "2026-11-11",
-          "cierre": 57.72
-        },
-        {
-          "fecha": "2026-11-12",
-          "cierre": 54.51
-        },
-        {
-          "fecha": "2026-11-13",
-          "cierre": 55.94
-        },
-        {
-          "fecha": "2026-11-16",
-          "cierre": 53.12
-        },
-        {
-          "fecha": "2026-11-17",
-          "cierre": 53.1
-        },
-        {
-          "fecha": "2026-11-18",
-          "cierre": 53.42
-        },
-        {
-          "fecha": "2026-11-19",
-          "cierre": 53.41
-        },
-        {
-          "fecha": "2026-11-20",
-          "cierre": 49.55
-        },
-        {
-          "fecha": "2026-11-23",
-          "cierre": 54.58
-        },
-        {
-          "fecha": "2026-11-24",
-          "cierre": 55.63
-        },
-        {
-          "fecha": "2026-11-25",
-          "cierre": 58.42
-        },
-        {
-          "fecha": "2026-11-27",
-          "cierre": 59.8
-        },
-        {
-          "fecha": "2026-11-30",
-          "cierre": 60.14
-        },
-        {
-          "fecha": "2026-12-01",
-          "cierre": 60.72
-        },
-        {
-          "fecha": "2026-12-02",
-          "cierre": 64.11
-        },
-        {
-          "fecha": "2026-12-03",
-          "cierre": 60.71
-        },
-        {
-          "fecha": "2026-12-04",
-          "cierre": 60.67
-        },
-        {
-          "fecha": "2026-12-07",
-          "cierre": 58.07
-        },
-        {
-          "fecha": "2026-12-08",
-          "cierre": 48.99
-        },
-        {
-          "fecha": "2026-12-09",
-          "cierre": 80.38
-        }
-      ],
-      "noticias": [
-        {
-          "titulo": "MBX Biosciences (MBX) Skyrockets to All-Time High. Time to Sell?",
-          "link": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-mbx-skyrockets-time-002957024.html",
-          "fuente": "Insider Monkey"
-        },
-        {
-          "titulo": "Sector Update: Healthcare Stocks Retreat Late Afternoon",
-          "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-retreat-afternoon-204948716.html",
-          "fuente": "MT Newswires"
-        },
-        {
-          "titulo": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
-          "link": "https://www.fool.com/investing/2026/12/09/why-shares-in-mbx-biosciences-surged-more-than-60-on-weight-loss-drug-trial-results/",
-          "fuente": "Motley Fool"
-        },
-        {
-          "titulo": "Sector Update: Healthcare Stocks Lower in Afternoon Trading",
-          "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-lower-afternoon-184458211.html",
-          "fuente": "MT Newswires"
-        },
-        {
-          "titulo": "MBX Biosciences surges on promising obesity drug results",
-          "link": "https://www.proactiveinvestors.com/companies/news/1103261/mbx-biosciences-surges-on-promising-obesity-drug-results-1103261.html",
-          "fuente": "Proactive"
-        }
-      ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Alcanzó máximos históricos tras presentar excelentes resultados en ensayos de su fármaco contra la obesidad.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El avance positivo en su tratamiento médico ha desatado compras entusiastas en el mercado. Es probable que el título mantenga una inercia alcista en las próximas sesiones. Toma en cuenta que la volatilidad en firmas biotecnológicas es alta y las noticias no aseguran el futuro."
-    },
-    {
-      "hay_señal": true,
-      "tipo_setup": "ruptura",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 140.05,
-      "stop_loss": 128.85,
-      "objetivo": 162.45,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 5.4x el promedio, lo que sugiere que compradores fuertes están entrando.",
-      "ticker": "AVAV",
-      "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 140.05,
-      "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 125.95
-        },
-        {
-          "fecha": "2026-10-29",
-          "cierre": 134.88
-        },
-        {
-          "fecha": "2026-10-30",
-          "cierre": 126.11
-        },
-        {
-          "fecha": "2026-11-02",
-          "cierre": 123.08
-        },
-        {
-          "fecha": "2026-11-03",
-          "cierre": 123.53
-        },
-        {
-          "fecha": "2026-11-04",
-          "cierre": 113.23
-        },
-        {
-          "fecha": "2026-11-05",
-          "cierre": 102.08
-        },
-        {
-          "fecha": "2026-11-06",
-          "cierre": 112.76
-        },
-        {
-          "fecha": "2026-11-09",
-          "cierre": 126.96
-        },
-        {
-          "fecha": "2026-11-10",
-          "cierre": 123.5
-        },
-        {
-          "fecha": "2026-11-11",
-          "cierre": 124.4
-        },
-        {
-          "fecha": "2026-11-12",
-          "cierre": 120.84
-        },
-        {
-          "fecha": "2026-11-13",
-          "cierre": 117.52
-        },
-        {
-          "fecha": "2026-11-16",
-          "cierre": 109.5
-        },
-        {
-          "fecha": "2026-11-17",
-          "cierre": 104.42
-        },
-        {
-          "fecha": "2026-11-18",
-          "cierre": 101.11
-        },
-        {
-          "fecha": "2026-11-19",
-          "cierre": 95.91
-        },
-        {
-          "fecha": "2026-11-20",
-          "cierre": 86.79
-        },
-        {
-          "fecha": "2026-11-23",
-          "cierre": 90.67
-        },
-        {
-          "fecha": "2026-11-24",
-          "cierre": 89.4
-        },
-        {
-          "fecha": "2026-11-25",
-          "cierre": 91.37
-        },
-        {
-          "fecha": "2026-11-27",
-          "cierre": 95.78
-        },
-        {
-          "fecha": "2026-11-30",
-          "cierre": 100.26
-        },
-        {
-          "fecha": "2026-12-01",
-          "cierre": 102.93
-        },
-        {
-          "fecha": "2026-12-02",
-          "cierre": 103.71
-        },
-        {
-          "fecha": "2026-12-03",
-          "cierre": 108.66
-        },
-        {
-          "fecha": "2026-12-04",
-          "cierre": 104.06
-        },
-        {
-          "fecha": "2026-12-07",
-          "cierre": 99.59
-        },
-        {
-          "fecha": "2026-12-08",
-          "cierre": 104.64
-        },
-        {
-          "fecha": "2026-12-09",
-          "cierre": 140.05
-        }
-      ],
-      "noticias": [
-        {
-          "titulo": "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
-          "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1?siteid=yhoof2&yptr=yahoo",
-          "fuente": "The Wall Street Journal"
-        },
-        {
-          "titulo": "AeroVironment (AVAV) Climbs 33.8% After This Milestone",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-climbs-33-8-003929580.html",
-          "fuente": "Insider Monkey"
-        },
-        {
-          "titulo": "AeroVironment (AVAV) Stock Rallies As Q2 Earnings Fuel Backlog Debate",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-stock-rallies-q2-001806514.html",
-          "fuente": "Simply Wall St."
-        },
-        {
-          "titulo": "Buy the Spike in AeroVironment (AVAV) Stock After Earnings?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/buy-spike-aerovironment-avav-stock-222600150.html",
-          "fuente": "Zacks"
-        },
-        {
-          "titulo": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/",
-          "fuente": "Motley Fool"
-        }
-      ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "La acción subió más del 33% tras reportar buenos resultados y alcanzar hitos operativos.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El sólido reporte financiero trimestral impulsa con fuerza las expectativas del mercado a corto plazo. La tendencia podría continuar siendo alcista durante los próximos días mientras dure el impulso de la noticia. No olvides que esta proyección se basa únicamente en los titulares."
-    },
-    {
-      "hay_señal": true,
-      "tipo_setup": "ruptura",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 26.38,
-      "stop_loss": 24.27,
-      "objetivo": 30.6,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 5.2x el promedio, lo que sugiere que compradores fuertes están entrando.",
-      "ticker": "CHWY",
-      "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 26.38,
-      "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 20.64
-        },
-        {
-          "fecha": "2026-10-29",
-          "cierre": 20.83
-        },
-        {
-          "fecha": "2026-10-30",
-          "cierre": 21.29
-        },
-        {
-          "fecha": "2026-11-02",
-          "cierre": 22.27
-        },
-        {
-          "fecha": "2026-11-03",
-          "cierre": 22.05
-        },
-        {
-          "fecha": "2026-11-04",
-          "cierre": 23.4
-        },
-        {
-          "fecha": "2026-11-05",
-          "cierre": 23.0
-        },
-        {
-          "fecha": "2026-11-06",
-          "cierre": 22.56
-        },
-        {
-          "fecha": "2026-11-09",
-          "cierre": 23.05
-        },
-        {
-          "fecha": "2026-11-10",
-          "cierre": 22.86
-        },
-        {
-          "fecha": "2026-11-11",
-          "cierre": 23.15
-        },
-        {
-          "fecha": "2026-11-12",
-          "cierre": 22.6
-        },
-        {
-          "fecha": "2026-11-13",
-          "cierre": 22.52
-        },
-        {
-          "fecha": "2026-11-16",
-          "cierre": 21.62
-        },
-        {
-          "fecha": "2026-11-17",
-          "cierre": 20.42
-        },
-        {
-          "fecha": "2026-11-18",
-          "cierre": 20.7
-        },
-        {
-          "fecha": "2026-11-19",
-          "cierre": 20.37
-        },
-        {
-          "fecha": "2026-11-20",
-          "cierre": 19.5
-        },
-        {
-          "fecha": "2026-11-23",
-          "cierre": 19.71
-        },
-        {
-          "fecha": "2026-11-24",
-          "cierre": 19.52
-        },
-        {
-          "fecha": "2026-11-25",
-          "cierre": 20.47
-        },
-        {
-          "fecha": "2026-11-27",
-          "cierre": 20.37
-        },
-        {
-          "fecha": "2026-11-30",
-          "cierre": 19.94
-        },
-        {
-          "fecha": "2026-12-01",
-          "cierre": 19.42
-        },
-        {
-          "fecha": "2026-12-02",
-          "cierre": 19.8
-        },
-        {
-          "fecha": "2026-12-03",
-          "cierre": 20.43
-        },
-        {
-          "fecha": "2026-12-04",
-          "cierre": 20.21
-        },
-        {
-          "fecha": "2026-12-07",
-          "cierre": 20.4
-        },
-        {
-          "fecha": "2026-12-08",
-          "cierre": 20.57
-        },
-        {
-          "fecha": "2026-12-09",
-          "cierre": 26.38
-        }
-      ],
-      "noticias": [
-        {
-          "titulo": "Chewy stock on track for best day ever as autoship sales grow, e-commerce play wins the pet space",
-          "link": "https://finance.yahoo.com/markets/stocks/article/chewy-stock-on-track-for-best-day-ever-as-autoship-sales-grow-e-commerce-play-wins-the-pet-space-180559374.html",
-          "fuente": "Yahoo Finance"
-        },
-        {
-          "titulo": "CHWY Stock Heads For Best Week Since April 2022: Analyst Questions If Chewy’s Earnings Rally Is Justified",
-          "link": "https://stocktwits.com/news-articles/markets/equity/chwy-stock-q3-earnings-short-sqeeze-not-justified-analyst-price-target/cN5ZNlXR9DO",
-          "fuente": "Stocktwits"
-        },
-        {
-          "titulo": "Chewy (CHWY) Suddenly Gets 28% Boost. Here’s Why",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/chewy-chwy-suddenly-gets-28-004029310.html",
-          "fuente": "Insider Monkey"
-        },
-        {
-          "titulo": "Chewy soars as Petco stumbles. Is the pet business turning into subscriptions only",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/chewy-soars-petco-stumbles-pet-232722025.html",
-          "fuente": "Investing.com"
-        },
-        {
-          "titulo": "Stock Market Today, Dec. 9: Chewy Stock Surges 28% as Earnings Beat and $1.25 Billion Buyback Ignite a Rally",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-chewy-stock-surges-28-as-earnings-beat-and-usd1-25-billion-buyback-ignite-a-rally/",
-          "fuente": "Motley Fool"
-        }
-      ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Se disparó un 28% tras superar las estimaciones de ganancias y anunciar una recompra de acciones por 1.250 millones de dólares.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El excelente balance trimestral sumado al plan masivo de recompra genera una fuerte ola de compras. Esto apunta a una perspectiva alcista en el corto plazo a medida que el mercado asimila los datos. Esta lectura informativa no representa una garantía financiera."
-    },
-    {
-      "hay_señal": true,
-      "tipo_setup": "ruptura",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 251.0,
-      "stop_loss": 230.92,
-      "objetivo": 291.16,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 7.0x el promedio, lo que sugiere que compradores fuertes están entrando.",
-      "ticker": "MOD",
-      "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 251.0,
-      "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 143.54
-        },
-        {
-          "fecha": "2026-10-29",
-          "cierre": 138.79
-        },
-        {
-          "fecha": "2026-10-30",
-          "cierre": 129.76
-        },
-        {
-          "fecha": "2026-11-02",
-          "cierre": 123.34
-        },
-        {
-          "fecha": "2026-11-03",
-          "cierre": 125.45
-        },
-        {
-          "fecha": "2026-11-04",
-          "cierre": 98.56
-        },
-        {
-          "fecha": "2026-11-05",
-          "cierre": 91.39
-        },
-        {
-          "fecha": "2026-11-06",
-          "cierre": 96.61
-        },
-        {
-          "fecha": "2026-11-09",
-          "cierre": 106.15
-        },
-        {
-          "fecha": "2026-11-10",
-          "cierre": 103.07
-        },
-        {
-          "fecha": "2026-11-11",
-          "cierre": 106.67
-        },
-        {
-          "fecha": "2026-11-12",
-          "cierre": 106.1
-        },
-        {
-          "fecha": "2026-11-13",
-          "cierre": 135.66
-        },
-        {
-          "fecha": "2026-11-16",
-          "cierre": 130.55
-        },
-        {
-          "fecha": "2026-11-17",
-          "cierre": 129.73
-        },
-        {
-          "fecha": "2026-11-18",
-          "cierre": 137.88
-        },
-        {
-          "fecha": "2026-11-19",
-          "cierre": 134.56
-        },
-        {
-          "fecha": "2026-11-20",
-          "cierre": 124.67
-        },
-        {
-          "fecha": "2026-11-23",
-          "cierre": 137.39
-        },
-        {
-          "fecha": "2026-11-24",
-          "cierre": 131.13
-        },
-        {
-          "fecha": "2026-11-25",
-          "cierre": 136.34
-        },
-        {
-          "fecha": "2026-11-27",
-          "cierre": 140.85
-        },
-        {
-          "fecha": "2026-11-30",
-          "cierre": 143.16
-        },
-        {
-          "fecha": "2026-12-01",
-          "cierre": 145.34
-        },
-        {
-          "fecha": "2026-12-02",
-          "cierre": 143.07
-        },
-        {
-          "fecha": "2026-12-03",
-          "cierre": 148.01
-        },
-        {
-          "fecha": "2026-12-04",
-          "cierre": 142.59
-        },
-        {
-          "fecha": "2026-12-07",
-          "cierre": 189.06
-        },
-        {
-          "fecha": "2026-12-08",
-          "cierre": 204.57
-        },
-        {
-          "fecha": "2026-12-09",
-          "cierre": 251.0
-        }
-      ],
-      "noticias": [
-        {
-          "titulo": "Modexus stock soars on Samsung's $15 billion buyout",
-          "link": "https://finance.yahoo.com/markets/stocks/article/modexus-stock-soars-on-samsungs-15-billion-buyout-154516622.html",
-          "fuente": "Yahoo Finance"
-        },
-        {
-          "titulo": "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
-          "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1?siteid=yhoof2&yptr=yahoo",
-          "fuente": "The Wall Street Journal"
-        },
-        {
-          "titulo": "Modexus Solutions (MOD) Soars 23%. This Tech Giant May Hold The reason",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-soars-23-003820907.html",
-          "fuente": "Insider Monkey"
-        },
-        {
-          "titulo": "Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips",
-          "link": "https://finance.yahoo.com/technology/ai/articles/samsung-makes-14-5-billion-230639836.html",
-          "fuente": "Investing.com"
-        },
-        {
-          "titulo": "A $14.5 Billion Catalyst Sending Modexus Solutions Stock Surging Today",
-          "link": "https://www.barchart.com/story/news/9212633/a-14-5-billion-catalyst-sending-modexus-solutions-stock-surging-today",
-          "fuente": "Barchart"
-        }
-      ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "La acción cotiza al alza ante los reportes de una posible adquisición por parte de Samsung por 14.500 millones de dólares.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Un interés de compra multimillonario por parte de un gigante tecnológico suele disparar y sostener el precio de una empresa. La perspectiva inmediata se perfila claramente alcista según la prensa. Recuerda que los titulares reportan rumores o acuerdos que aún deben consolidarse."
-    },
-    {
-      "hay_señal": true,
-      "tipo_setup": "momentum",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 98.09,
-      "stop_loss": 90.24,
-      "objetivo": 113.79,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio se movió 10.21% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
-      "ticker": "DNTH",
-      "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 98.09,
-      "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 82.31
-        },
-        {
-          "fecha": "2026-10-29",
-          "cierre": 82.7
-        },
-        {
-          "fecha": "2026-10-30",
-          "cierre": 82.38
-        },
-        {
-          "fecha": "2026-11-02",
-          "cierre": 82.25
-        },
-        {
-          "fecha": "2026-11-03",
-          "cierre": 82.7
-        },
-        {
-          "fecha": "2026-11-04",
-          "cierre": 85.81
-        },
-        {
-          "fecha": "2026-11-05",
-          "cierre": 83.01
-        },
-        {
-          "fecha": "2026-11-06",
-          "cierre": 86.03
-        },
-        {
-          "fecha": "2026-11-09",
-          "cierre": 90.0
-        },
-        {
-          "fecha": "2026-11-10",
-          "cierre": 88.81
-        },
-        {
-          "fecha": "2026-11-11",
-          "cierre": 89.3
-        },
-        {
-          "fecha": "2026-11-12",
-          "cierre": 92.48
-        },
-        {
-          "fecha": "2026-11-13",
-          "cierre": 91.81
-        },
-        {
-          "fecha": "2026-11-16",
-          "cierre": 89.55
-        },
-        {
-          "fecha": "2026-11-17",
-          "cierre": 86.98
-        },
-        {
-          "fecha": "2026-11-18",
-          "cierre": 83.98
-        },
-        {
-          "fecha": "2026-11-19",
-          "cierre": 84.83
-        },
-        {
-          "fecha": "2026-11-20",
-          "cierre": 84.55
-        },
-        {
-          "fecha": "2026-11-23",
-          "cierre": 91.65
-        },
-        {
-          "fecha": "2026-11-24",
-          "cierre": 101.14
-        },
-        {
-          "fecha": "2026-11-25",
-          "cierre": 99.01
-        },
-        {
-          "fecha": "2026-11-27",
-          "cierre": 101.25
-        },
-        {
-          "fecha": "2026-11-30",
-          "cierre": 99.88
-        },
-        {
-          "fecha": "2026-12-01",
-          "cierre": 98.33
-        },
-        {
-          "fecha": "2026-12-02",
-          "cierre": 89.0
-        },
-        {
-          "fecha": "2026-12-03",
-          "cierre": 87.42
-        },
-        {
-          "fecha": "2026-12-04",
-          "cierre": 86.35
-        },
-        {
-          "fecha": "2026-12-07",
-          "cierre": 84.82
-        },
-        {
-          "fecha": "2026-12-08",
-          "cierre": 81.09
-        },
-        {
-          "fecha": "2026-12-09",
-          "cierre": 98.09
-        }
-      ],
-      "noticias": [
-        {
-          "titulo": "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
-          "link": "https://www.investors.com/news/technology/dianthus-therapeutics-mmn-argenx-rival/?src=A00220&yptr=yahoo",
-          "fuente": "Investor's Business Daily"
-        },
-        {
-          "titulo": "Dianthus Soars 17% on Nerve-Disease Trial Win: R&D Head Says Results “Exceeded Our Most Optimistic Projections”",
-          "link": "https://www.tikr.com/blog/dianthus-soars-17-on-nerve-disease-trial-win-rd-head-says-results-exceeded-our-most-optimistic-projections?ref=yahoofinance&tlnk=yf-261209-7w5337mm",
-          "fuente": "TIKR"
-        },
-        {
-          "titulo": "Dianthus Therapeutics Shares Rise 21% as Phase 2 Claseprubart Trial Meets Key Endpoints",
-          "link": "https://investorshub.advfn.com/market-news/article/41560/dianthus-therapeutics-shares-rise-21-as-phase-2-claseprubart-trial-meets-key-endpoints",
-          "fuente": "InvestorsHub"
-        },
-        {
-          "titulo": "Dianthus Therapeutics stock jumps 21% on positive MMN trial data",
-          "link": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-stock-jumps-21-131619939.html",
-          "fuente": "Investing.com"
-        },
-        {
-          "titulo": "DNTH Stock Gains 26% in a Month: What's Next for the Biotech?",
-          "link": "https://finance.yahoo.com/healthcare/articles/dnth-stock-gains-26-month-163900648.html",
-          "fuente": "Zacks"
-        }
-      ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Avanzó más de un 20% gracias a que sus ensayos clínicos en enfermedades nerviosas superaron las expectativas más optimistas.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El éxito en las pruebas de Fase 2 motiva a los inversores a apostar por el crecimiento de la empresa. Se anticipa un sesgo alcista para la cotización en el corto plazo en respuesta al anuncio. Esta deducción se limita a la información disponible en las noticias."
-    },
-    {
-      "hay_señal": true,
-      "tipo_setup": "ruptura",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 33.84,
-      "stop_loss": 31.13,
-      "objetivo": 39.26,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 3.8x el promedio, lo que sugiere que compradores fuertes están entrando.",
-      "ticker": "NAVN",
-      "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 33.84,
-      "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 27.0
-        },
-        {
-          "fecha": "2026-10-29",
-          "cierre": 26.63
-        },
-        {
-          "fecha": "2026-10-30",
-          "cierre": 26.1
-        },
-        {
-          "fecha": "2026-11-02",
-          "cierre": 25.38
-        },
-        {
-          "fecha": "2026-11-03",
-          "cierre": 24.8
-        },
-        {
-          "fecha": "2026-11-04",
-          "cierre": 27.06
-        },
-        {
-          "fecha": "2026-11-05",
-          "cierre": 25.42
-        },
-        {
-          "fecha": "2026-11-06",
-          "cierre": 25.48
-        },
-        {
-          "fecha": "2026-11-09",
-          "cierre": 26.08
-        },
-        {
-          "fecha": "2026-11-10",
-          "cierre": 24.68
-        },
-        {
-          "fecha": "2026-11-11",
-          "cierre": 26.4
-        },
-        {
-          "fecha": "2026-11-12",
-          "cierre": 26.19
-        },
-        {
-          "fecha": "2026-11-13",
-          "cierre": 25.42
-        },
-        {
-          "fecha": "2026-11-16",
-          "cierre": 25.98
-        },
-        {
-          "fecha": "2026-11-17",
-          "cierre": 25.06
-        },
-        {
-          "fecha": "2026-11-18",
-          "cierre": 24.98
-        },
-        {
-          "fecha": "2026-11-19",
-          "cierre": 24.33
-        },
-        {
-          "fecha": "2026-11-20",
-          "cierre": 24.18
-        },
-        {
-          "fecha": "2026-11-23",
-          "cierre": 26.03
-        },
-        {
-          "fecha": "2026-11-24",
-          "cierre": 26.42
-        },
-        {
-          "fecha": "2026-11-25",
-          "cierre": 27.11
-        },
-        {
-          "fecha": "2026-11-27",
-          "cierre": 28.2
-        },
-        {
-          "fecha": "2026-11-30",
-          "cierre": 28.93
-        },
-        {
-          "fecha": "2026-12-01",
-          "cierre": 29.37
-        },
-        {
-          "fecha": "2026-12-02",
-          "cierre": 29.66
-        },
-        {
-          "fecha": "2026-12-03",
-          "cierre": 30.18
-        },
-        {
-          "fecha": "2026-12-04",
-          "cierre": 29.73
-        },
-        {
-          "fecha": "2026-12-07",
-          "cierre": 29.21
-        },
-        {
-          "fecha": "2026-12-08",
-          "cierre": 28.75
-        },
-        {
-          "fecha": "2026-12-09",
-          "cierre": 33.84
-        }
-      ],
-      "noticias": [
-        {
-          "titulo": "Why Navan Stock Surged Today",
-          "link": "https://www.fool.com/investing/2026/12/09/why-navan-stock-surged-today/",
-          "fuente": "Motley Fool"
-        },
-        {
-          "titulo": "Navan (NAVN) Soars 18% on These 2 Twin Catalysts",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/navan-navn-soars-18-2-003549342.html",
-          "fuente": "Insider Monkey"
-        },
-        {
-          "titulo": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/?src=A00220&yptr=yahoo",
-          "fuente": "Investor's Business Daily"
-        },
-        {
-          "titulo": "Navan earnings analysis: questions answered and next catalysts",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/navan-earnings-analysis-questions-answered-202653788.html",
-          "fuente": "Investing.com"
-        },
-        {
-          "titulo": "Navan's strong 2028 outlook can lift shares further, Jefferies says",
-          "link": "https://www.proactiveinvestors.com/companies/news/1103268/navan-s-strong-2028-outlook-can-lift-shares-further-jefferies-says-1103268.html",
-          "fuente": "Proactive"
-        }
-      ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Aumentó un 18% impulsada por buenos resultados y perspectivas favorables destacadas por analistas.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El respaldo de análisis financieros y catalizadores positivos recientes generan un entorno optimista. Por ello, la acción podría continuar su recorrido al alza en los próximos días. Considera que esta perspectiva se basa estrictamente en la lectura de titulares."
-    },
-    {
-      "hay_señal": true,
-      "tipo_setup": "momentum",
-      "direccion": "short",
-      "confianza": "alta",
-      "entrada": 81.85,
-      "stop_loss": 88.4,
-      "objetivo": 68.75,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio se movió -7.2% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
-      "ticker": "ORA",
-      "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 81.85,
-      "historial_precios": [
-        {
-          "fecha": "2026-10-28",
-          "cierre": 91.54
-        },
-        {
-          "fecha": "2026-10-29",
-          "cierre": 92.1
-        },
-        {
-          "fecha": "2026-10-30",
-          "cierre": 89.57
-        },
-        {
-          "fecha": "2026-11-02",
-          "cierre": 91.75
-        },
-        {
-          "fecha": "2026-11-03",
-          "cierre": 94.06
-        },
-        {
-          "fecha": "2026-11-04",
-          "cierre": 94.15
-        },
-        {
-          "fecha": "2026-11-05",
-          "cierre": 92.85
-        },
-        {
-          "fecha": "2026-11-06",
-          "cierre": 91.78
-        },
-        {
-          "fecha": "2026-11-09",
-          "cierre": 94.44
-        },
-        {
-          "fecha": "2026-11-10",
-          "cierre": 92.26
-        },
-        {
-          "fecha": "2026-11-11",
-          "cierre": 93.11
-        },
-        {
-          "fecha": "2026-11-12",
-          "cierre": 90.33
-        },
-        {
-          "fecha": "2026-11-13",
-          "cierre": 90.33
-        },
-        {
-          "fecha": "2026-11-16",
-          "cierre": 89.2
-        },
-        {
-          "fecha": "2026-11-17",
-          "cierre": 88.65
-        },
-        {
-          "fecha": "2026-11-18",
-          "cierre": 91.44
-        },
-        {
-          "fecha": "2026-11-19",
-          "cierre": 87.94
-        },
-        {
-          "fecha": "2026-11-20",
-          "cierre": 83.93
-        },
-        {
-          "fecha": "2026-11-23",
-          "cierre": 85.09
-        },
-        {
-          "fecha": "2026-11-24",
-          "cierre": 84.0
-        },
-        {
-          "fecha": "2026-11-25",
-          "cierre": 84.6
-        },
-        {
-          "fecha": "2026-11-27",
-          "cierre": 85.0
-        },
-        {
-          "fecha": "2026-11-30",
-          "cierre": 85.53
-        },
-        {
-          "fecha": "2026-12-01",
-          "cierre": 87.76
-        },
-        {
-          "fecha": "2026-12-02",
-          "cierre": 88.2
-        },
-        {
-          "fecha": "2026-12-03",
-          "cierre": 93.33
-        },
-        {
-          "fecha": "2026-12-04",
-          "cierre": 92.32
-        },
-        {
-          "fecha": "2026-12-07",
-          "cierre": 90.54
-        },
-        {
-          "fecha": "2026-12-08",
-          "cierre": 90.61
-        },
-        {
-          "fecha": "2026-12-09",
-          "cierre": 81.85
-        }
-      ],
-      "noticias": [
-        {
-          "titulo": "Why Ormat Technologies Stock Is Plunging Today",
-          "link": "https://www.fool.com/investing/2026/12/09/why-ormat-technologies-stock-is-plunging-today/",
-          "fuente": "Motley Fool"
-        },
-        {
-          "titulo": "Ormat Technologies Sinks 10% on “Upsized” Stock Offering Days After Up to 1 GW Geothermal Deal",
-          "link": "https://www.tikr.com/blog/ormat-technologies-sinks-10-on-upsized-stock-offering-days-after-up-to-1-gw-geothermal-deal?ref=yahoofinance&tlnk=yf-261209-6gvv66xm",
-          "fuente": "TIKR"
-        },
-        {
-          "titulo": "AMRC vs. ORA: Which Stock Is the Better Value Option?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amrc-vs-ora-stock-better-154003602.html",
-          "fuente": "Zacks"
-        },
-        {
-          "titulo": "Fervo Energy Is Up 26% in a Month After Cape Station Held Up. Is “Always-On, Low-Cost” Geothermal a Buy?",
-          "link": "https://www.tikr.com/blog/fervo-energy-is-up-26-in-a-month-after-cape-station-held-up-is-always-on-low-cost-geothermal-a-buy?ref=yahoofinance&tlnk=yf-261209-3jqqm3x3",
-          "fuente": "TIKR"
+          "titulo": "Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits?",
+          "link": "https://247wallst.com/investing/2026/12/10/chipotle-stock-just-hit-its-highest-close-since-january-time-to-take-profits/",
+          "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Ormat Technologies stock drops after $500M share offering launch",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ormat-technologies-stock-drops-500m-224918299.html",
-          "fuente": "Investing.com"
+          "titulo": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike",
+          "link": "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/",
+          "fuente": "24/7 Wall St."
         }
       ],
       "noticias_sentimiento": "negativo",
-      "noticias_resumen": "Sufrió una caída del 10% tras lanzar una oferta ampliada de acciones por 500 millones de dólares.",
+      "noticias_resumen": "Las fuertes caídas del sector tecnológico y de semiconductores arrastran las expectativas de este índice enfocado en innovación.",
       "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "El anuncio de emisión de nuevos títulos diluye el valor para los accionistas actuales y provoca ventas masivas. En consecuencia, la inclinación del precio se prevé bajista a corto plazo. Es fundamental saber que esta estimación no es una certeza del mercado."
+      "noticias_prediccion": "Tras el ajuste de tasas de la Reserva Federal y la corrección de grandes valores tecnológicos, es probable que la tendencia de corto plazo sea a la baja. Cabe resaltar que esto es solo una evaluación basada en prensa."
+    },
+    {
+      "hay_señal": true,
+      "tipo_setup": "ruptura",
+      "direccion": "long",
+      "confianza": "alta",
+      "entrada": 40.81,
+      "stop_loss": 37.55,
+      "objetivo": 47.33,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 3.3x el promedio, lo que sugiere que compradores fuertes están entrando.",
+      "ticker": "VKTX",
+      "sector": "Tendencia del día",
+      "precio_al_momento_del_analisis": 40.81,
+      "historial_precios": [
+        {
+          "fecha": "2026-10-29",
+          "cierre": 26.86
+        },
+        {
+          "fecha": "2026-10-30",
+          "cierre": 27.28
+        },
+        {
+          "fecha": "2026-11-02",
+          "cierre": 26.83
+        },
+        {
+          "fecha": "2026-11-03",
+          "cierre": 26.09
+        },
+        {
+          "fecha": "2026-11-04",
+          "cierre": 27.97
+        },
+        {
+          "fecha": "2026-11-05",
+          "cierre": 25.79
+        },
+        {
+          "fecha": "2026-11-06",
+          "cierre": 26.84
+        },
+        {
+          "fecha": "2026-11-09",
+          "cierre": 28.99
+        },
+        {
+          "fecha": "2026-11-10",
+          "cierre": 28.66
+        },
+        {
+          "fecha": "2026-11-11",
+          "cierre": 28.44
+        },
+        {
+          "fecha": "2026-11-12",
+          "cierre": 27.58
+        },
+        {
+          "fecha": "2026-11-13",
+          "cierre": 29.22
+        },
+        {
+          "fecha": "2026-11-16",
+          "cierre": 26.8
+        },
+        {
+          "fecha": "2026-11-17",
+          "cierre": 26.88
+        },
+        {
+          "fecha": "2026-11-18",
+          "cierre": 26.17
+        },
+        {
+          "fecha": "2026-11-19",
+          "cierre": 25.84
+        },
+        {
+          "fecha": "2026-11-20",
+          "cierre": 24.77
+        },
+        {
+          "fecha": "2026-11-23",
+          "cierre": 27.69
+        },
+        {
+          "fecha": "2026-11-24",
+          "cierre": 29.48
+        },
+        {
+          "fecha": "2026-11-25",
+          "cierre": 31.38
+        },
+        {
+          "fecha": "2026-11-27",
+          "cierre": 31.41
+        },
+        {
+          "fecha": "2026-11-30",
+          "cierre": 32.59
+        },
+        {
+          "fecha": "2026-12-01",
+          "cierre": 32.83
+        },
+        {
+          "fecha": "2026-12-02",
+          "cierre": 34.63
+        },
+        {
+          "fecha": "2026-12-03",
+          "cierre": 34.49
+        },
+        {
+          "fecha": "2026-12-04",
+          "cierre": 34.42
+        },
+        {
+          "fecha": "2026-12-07",
+          "cierre": 32.03
+        },
+        {
+          "fecha": "2026-12-08",
+          "cierre": 30.91
+        },
+        {
+          "fecha": "2026-12-09",
+          "cierre": 34.95
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 40.81
+        }
+      ],
+      "noticias": [
+        {
+          "titulo": "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
+          "link": "https://www.fool.com/investing/2026/12/10/viking-therapeutics-just-soared-13-is-the-stock-a-smart-buy-for-2027/",
+          "fuente": "Motley Fool"
+        },
+        {
+          "titulo": "What Sent Viking Therapeutics Stock Higher?",
+          "link": "https://www.trefis.com/stock/vktx/articles/633663/what-sent-viking-therapeutics-stock-higher/2026-12-10",
+          "fuente": "Trefis"
+        },
+        {
+          "titulo": "Novo's 2027 Outlook: What Should Investors Expect From the Stock?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/novos-2027-outlook-investors-expect-143400217.html",
+          "fuente": "Zacks"
+        },
+        {
+          "titulo": "Does Viking Stock's Run Make Sense Without Any Sales?",
+          "link": "https://www.trefis.com/stock/vktx/articles/633575/does-viking-stock-s-run-make-sense-without-any-sales/2026-12-10",
+          "fuente": "Trefis"
+        },
+        {
+          "titulo": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+          "link": "https://finance.yahoo.com/healthcare/articles/vktx-stock-jumps-13-rumors-124100396.html",
+          "fuente": "Zacks"
+        }
+      ],
+      "noticias_sentimiento": "positivo",
+      "noticias_resumen": "Un salto de 13% impulsado por rumores de compra por parte de AbbVie genera un fuerte entusiasmo comprador.",
+      "noticias_perspectiva": "alcista",
+      "noticias_prediccion": "La especulación sobre una posible adquisición podría mantener el interés inversor elevando la cotización en las próximas sesiones. Es esencial entender que los rumores de compra no garantizan un acuerdo definitivo."
+    },
+    {
+      "hay_señal": true,
+      "tipo_setup": "momentum",
+      "direccion": "long",
+      "confianza": "media",
+      "entrada": 6.95,
+      "stop_loss": 6.39,
+      "objetivo": 8.07,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio se movió 9.01% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
+      "ticker": "SKYD",
+      "sector": "Tendencia del día",
+      "precio_al_momento_del_analisis": 6.95,
+      "historial_precios": [
+        {
+          "fecha": "2026-10-29",
+          "cierre": 7.9
+        },
+        {
+          "fecha": "2026-10-30",
+          "cierre": 7.95
+        },
+        {
+          "fecha": "2026-11-02",
+          "cierre": 8.07
+        },
+        {
+          "fecha": "2026-11-03",
+          "cierre": 8.08
+        },
+        {
+          "fecha": "2026-11-04",
+          "cierre": 8.39
+        },
+        {
+          "fecha": "2026-11-05",
+          "cierre": 8.15
+        },
+        {
+          "fecha": "2026-11-06",
+          "cierre": 8.01
+        },
+        {
+          "fecha": "2026-11-09",
+          "cierre": 8.7
+        },
+        {
+          "fecha": "2026-11-10",
+          "cierre": 8.04
+        },
+        {
+          "fecha": "2026-11-11",
+          "cierre": 7.9
+        },
+        {
+          "fecha": "2026-11-12",
+          "cierre": 7.59
+        },
+        {
+          "fecha": "2026-11-13",
+          "cierre": 7.52
+        },
+        {
+          "fecha": "2026-11-16",
+          "cierre": 7.04
+        },
+        {
+          "fecha": "2026-11-17",
+          "cierre": 6.92
+        },
+        {
+          "fecha": "2026-11-18",
+          "cierre": 6.63
+        },
+        {
+          "fecha": "2026-11-19",
+          "cierre": 6.34
+        },
+        {
+          "fecha": "2026-11-20",
+          "cierre": 6.2
+        },
+        {
+          "fecha": "2026-11-23",
+          "cierre": 6.33
+        },
+        {
+          "fecha": "2026-11-24",
+          "cierre": 6.5
+        },
+        {
+          "fecha": "2026-11-25",
+          "cierre": 6.53
+        },
+        {
+          "fecha": "2026-11-27",
+          "cierre": 6.62
+        },
+        {
+          "fecha": "2026-11-30",
+          "cierre": 6.54
+        },
+        {
+          "fecha": "2026-12-01",
+          "cierre": 6.57
+        },
+        {
+          "fecha": "2026-12-02",
+          "cierre": 6.43
+        },
+        {
+          "fecha": "2026-12-03",
+          "cierre": 6.38
+        },
+        {
+          "fecha": "2026-12-04",
+          "cierre": 6.41
+        },
+        {
+          "fecha": "2026-12-07",
+          "cierre": 6.44
+        },
+        {
+          "fecha": "2026-12-08",
+          "cierre": 6.52
+        },
+        {
+          "fecha": "2026-12-09",
+          "cierre": 6.45
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 6.95
+        }
+      ],
+      "noticias": [
+        {
+          "titulo": "Skydance still planning to cut $6 billion in costs over 3 years, co-CEO Ynon Kreiz says",
+          "link": "https://finance.yahoo.com/markets/stocks/article/skydance-still-planning-to-cut-6-billion-in-costs-over-3-years-co-ceo-ynon-kreiz-says-182136949.html",
+          "fuente": "Yahoo Finance"
+        },
+        {
+          "titulo": "A $13 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+          "link": "https://www.tikr.com/blog/a-13-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261207-g6v6w4v9",
+          "fuente": "TIKR"
+        },
+        {
+          "titulo": "Skydance Signs Five-Year Television Content Agreement With France’s Mediawan to Expand International Streaming Offering",
+          "link": "https://investorshub.advfn.com/market-news/article/41307/skydance-signs-five-year-television-content-agreement-with-frances-mediawan-to-expand-international-streaming-offering",
+          "fuente": "InvestorsHub"
+        },
+        {
+          "titulo": "Skydance Reportedly Weighs Up to 8,000 Warner Bros. Job Cuts. Elizabeth Warren Blames Trump",
+          "link": "https://finance.yahoo.com/media-advertising/articles/skydance-reportedly-weighs-8-000-104507327.html",
+          "fuente": "Benzinga"
+        },
+        {
+          "titulo": "Warner Bros. Employees Face Sobering Reality in 2027(edit1)",
+          "link": "https://finance.yahoo.com/media-advertising/articles/warner-bros-employees-face-sobering-201625672.html",
+          "fuente": "GuruFocus.com"
+        }
+      ],
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "Los importantes planes de recorte de costes y nuevos acuerdos de emisión se ven contrarrestados por la perspectiva de despidos masivos.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "El equilibrio entre la búsqueda de rentabilidad mediante reducción de gastos y la incertidumbre laboral podría congelar el precio en un rango estrecho. Esta proyección responde únicamente a las informaciones periodísticas."
+    },
+    {
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "ticker": "XPEV",
+      "sector": "Tendencia del día",
+      "precio_al_momento_del_analisis": 8.53,
+      "historial_precios": [
+        {
+          "fecha": "2026-10-29",
+          "cierre": 9.18
+        },
+        {
+          "fecha": "2026-10-30",
+          "cierre": 9.04
+        },
+        {
+          "fecha": "2026-11-02",
+          "cierre": 9.57
+        },
+        {
+          "fecha": "2026-11-03",
+          "cierre": 9.67
+        },
+        {
+          "fecha": "2026-11-04",
+          "cierre": 9.85
+        },
+        {
+          "fecha": "2026-11-05",
+          "cierre": 9.6
+        },
+        {
+          "fecha": "2026-11-06",
+          "cierre": 10.24
+        },
+        {
+          "fecha": "2026-11-09",
+          "cierre": 10.22
+        },
+        {
+          "fecha": "2026-11-10",
+          "cierre": 10.13
+        },
+        {
+          "fecha": "2026-11-11",
+          "cierre": 9.83
+        },
+        {
+          "fecha": "2026-11-12",
+          "cierre": 9.46
+        },
+        {
+          "fecha": "2026-11-13",
+          "cierre": 9.37
+        },
+        {
+          "fecha": "2026-11-16",
+          "cierre": 9.67
+        },
+        {
+          "fecha": "2026-11-17",
+          "cierre": 9.99
+        },
+        {
+          "fecha": "2026-11-18",
+          "cierre": 9.74
+        },
+        {
+          "fecha": "2026-11-19",
+          "cierre": 9.38
+        },
+        {
+          "fecha": "2026-11-20",
+          "cierre": 8.08
+        },
+        {
+          "fecha": "2026-11-23",
+          "cierre": 8.68
+        },
+        {
+          "fecha": "2026-11-24",
+          "cierre": 9.02
+        },
+        {
+          "fecha": "2026-11-25",
+          "cierre": 8.99
+        },
+        {
+          "fecha": "2026-11-27",
+          "cierre": 9.28
+        },
+        {
+          "fecha": "2026-11-30",
+          "cierre": 8.89
+        },
+        {
+          "fecha": "2026-12-01",
+          "cierre": 8.81
+        },
+        {
+          "fecha": "2026-12-02",
+          "cierre": 8.33
+        },
+        {
+          "fecha": "2026-12-03",
+          "cierre": 8.24
+        },
+        {
+          "fecha": "2026-12-04",
+          "cierre": 8.07
+        },
+        {
+          "fecha": "2026-12-07",
+          "cierre": 8.1
+        },
+        {
+          "fecha": "2026-12-08",
+          "cierre": 7.97
+        },
+        {
+          "fecha": "2026-12-09",
+          "cierre": 7.97
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 8.53
+        }
+      ],
+      "noticias": [
+        {
+          "titulo": "NIO Is Guiding Q4 Revenue Down as Much as 15%. Its December 19 NIO Day Has to Sell 2027",
+          "link": "https://www.tikr.com/blog/nio-is-guiding-q4-revenue-down-as-much-as-15-its-december-19-nio-day-has-to-sell-2027?ref=yahoofinance&tlnk=yf-261210-6j2r3x2j",
+          "fuente": "TIKR"
+        },
+        {
+          "titulo": "Musk Calls Chinese Carmakers “Super Good.” BYD Is the Proof in Tesla’s Own Market",
+          "link": "https://www.tikr.com/blog/musk-calls-chinese-carmakers-super-good-byd-is-the-proof-in-teslas-own-market?ref=yahoofinance&tlnk=yf-261209-3hhx79qq",
+          "fuente": "TIKR"
+        },
+        {
+          "titulo": "Top China Tech Plays Worth Adding to Your Portfolio in 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-china-tech-plays-worth-145700881.html",
+          "fuente": "Zacks"
+        },
+        {
+          "titulo": "Can NIO's New Product Pipeline Sustain Its Growth Momentum?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nios-product-pipeline-sustain-growth-142100993.html",
+          "fuente": "Zacks"
+        },
+        {
+          "titulo": "Tesla “Should Be Down 60 to 80 Percent,” Warns Scott Galloway. Without SpaceX, Here’s What the Car Business Is Worth",
+          "link": "https://www.tikr.com/blog/tesla-should-be-down-60-to-80-percent-warns-scott-galloway-without-spacex-heres-what-the-car-business-is-worth?ref=yahoofinance&tlnk=yf-261209-878c4g85",
+          "fuente": "TIKR"
+        }
+      ],
+      "noticias_sentimiento": "positivo",
+      "noticias_resumen": "El elogio del sector automotriz chino y la recomendación como valor clave tecnológico favorecen a la empresa.",
+      "noticias_perspectiva": "alcista",
+      "noticias_prediccion": "El buen momento percepción general de los fabricantes chinos de vehículos eléctricos podría atraer mayor volumen comprador hacia el título en los días siguientes. Hay que recordar que esto no implica una certeza absoluta de subida."
+    },
+    {
+      "hay_señal": true,
+      "tipo_setup": "ruptura",
+      "direccion": "long",
+      "confianza": "alta",
+      "entrada": 191.94,
+      "stop_loss": 176.58,
+      "objetivo": 222.66,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 1.4x el promedio, lo que sugiere que compradores fuertes están entrando.",
+      "ticker": "FRHC",
+      "sector": "Tendencia del día",
+      "precio_al_momento_del_analisis": 191.94,
+      "historial_precios": [
+        {
+          "fecha": "2026-10-29",
+          "cierre": 183.67
+        },
+        {
+          "fecha": "2026-10-30",
+          "cierre": 187.0
+        },
+        {
+          "fecha": "2026-11-02",
+          "cierre": 187.3
+        },
+        {
+          "fecha": "2026-11-03",
+          "cierre": 186.83
+        },
+        {
+          "fecha": "2026-11-04",
+          "cierre": 186.82
+        },
+        {
+          "fecha": "2026-11-05",
+          "cierre": 177.17
+        },
+        {
+          "fecha": "2026-11-06",
+          "cierre": 178.85
+        },
+        {
+          "fecha": "2026-11-09",
+          "cierre": 174.6
+        },
+        {
+          "fecha": "2026-11-10",
+          "cierre": 165.47
+        },
+        {
+          "fecha": "2026-11-11",
+          "cierre": 163.72
+        },
+        {
+          "fecha": "2026-11-12",
+          "cierre": 158.01
+        },
+        {
+          "fecha": "2026-11-13",
+          "cierre": 156.02
+        },
+        {
+          "fecha": "2026-11-16",
+          "cierre": 159.54
+        },
+        {
+          "fecha": "2026-11-17",
+          "cierre": 145.82
+        },
+        {
+          "fecha": "2026-11-18",
+          "cierre": 151.11
+        },
+        {
+          "fecha": "2026-11-19",
+          "cierre": 154.32
+        },
+        {
+          "fecha": "2026-11-20",
+          "cierre": 155.26
+        },
+        {
+          "fecha": "2026-11-23",
+          "cierre": 164.25
+        },
+        {
+          "fecha": "2026-11-24",
+          "cierre": 171.29
+        },
+        {
+          "fecha": "2026-11-25",
+          "cierre": 175.58
+        },
+        {
+          "fecha": "2026-11-27",
+          "cierre": 169.01
+        },
+        {
+          "fecha": "2026-11-30",
+          "cierre": 168.94
+        },
+        {
+          "fecha": "2026-12-01",
+          "cierre": 163.02
+        },
+        {
+          "fecha": "2026-12-02",
+          "cierre": 168.15
+        },
+        {
+          "fecha": "2026-12-03",
+          "cierre": 175.62
+        },
+        {
+          "fecha": "2026-12-04",
+          "cierre": 131.01
+        },
+        {
+          "fecha": "2026-12-07",
+          "cierre": 143.02
+        },
+        {
+          "fecha": "2026-12-08",
+          "cierre": 172.6
+        },
+        {
+          "fecha": "2026-12-09",
+          "cierre": 179.19
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 191.94
+        }
+      ],
+      "noticias": [
+        {
+          "titulo": "Large-cap US stocks holding gains as broader market sells off",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html",
+          "fuente": "Investing.com"
+        },
+        {
+          "titulo": "Freedom Holding Is Up 36% in a Year, SEC Fraud Charges and All. An Officer Just Bought $1.6 Million More",
+          "link": "https://www.tikr.com/blog/freedom-holding-is-up-36-in-a-year-sec-fraud-charges-and-all-an-officer-just-bought-1-6-million-more?ref=yahoofinance&tlnk=yf-261210-8j8fcfr5",
+          "fuente": "TIKR"
+        },
+        {
+          "titulo": "CORPWATCH: Kazakhstan’s Freedom Holding shares recover SEC losses as Turlov plays down delisting risk",
+          "link": "https://www.intellinews.com/corpwatch-kazakhstans-freedom-holding-shares-recover-sec-losses-as-turlov-plays-down-delisting-risk/",
+          "fuente": "IntelliNews"
+        },
+        {
+          "titulo": "Freedom Holding (FRHC) Jumped, But What Is Behind The Latest Attention?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-frhc-jumped-behind-042320945.html",
+          "fuente": "Simply Wall St."
+        },
+        {
+          "titulo": "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
+          "link": "https://www.wsj.com/sports/timur-turlov-chess-fide-sec-fraud-4b0f94f2?siteid=yhoof2&yptr=yahoo",
+          "fuente": "The Wall Street Journal"
+        }
+      ],
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "A pesar de acusaciones de fraude de la SEC, la acción acumula grandes avances y ejecutivos compran millones en acciones.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "La pugna entre el riesgo legal del regulador y la fuerte convicción interna con subida de precios apunta a jornadas de alta volatilidad sin rumbo fijo. Esta perspectiva se deriva exclusivamente de las noticias expuestas."
+    },
+    {
+      "hay_señal": true,
+      "tipo_setup": "ruptura",
+      "direccion": "long",
+      "confianza": "alta",
+      "entrada": 15.73,
+      "stop_loss": 14.47,
+      "objetivo": 18.25,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 1.4x el promedio, lo que sugiere que compradores fuertes están entrando.",
+      "ticker": "MAAS",
+      "sector": "Tendencia del día",
+      "precio_al_momento_del_analisis": 15.73,
+      "historial_precios": [
+        {
+          "fecha": "2026-10-29",
+          "cierre": 12.23
+        },
+        {
+          "fecha": "2026-10-30",
+          "cierre": 12.25
+        },
+        {
+          "fecha": "2026-11-02",
+          "cierre": 12.42
+        },
+        {
+          "fecha": "2026-11-03",
+          "cierre": 12.11
+        },
+        {
+          "fecha": "2026-11-04",
+          "cierre": 11.15
+        },
+        {
+          "fecha": "2026-11-05",
+          "cierre": 10.58
+        },
+        {
+          "fecha": "2026-11-06",
+          "cierre": 10.19
+        },
+        {
+          "fecha": "2026-11-09",
+          "cierre": 10.15
+        },
+        {
+          "fecha": "2026-11-10",
+          "cierre": 9.74
+        },
+        {
+          "fecha": "2026-11-11",
+          "cierre": 10.34
+        },
+        {
+          "fecha": "2026-11-12",
+          "cierre": 10.24
+        },
+        {
+          "fecha": "2026-11-13",
+          "cierre": 9.98
+        },
+        {
+          "fecha": "2026-11-16",
+          "cierre": 9.88
+        },
+        {
+          "fecha": "2026-11-17",
+          "cierre": 9.61
+        },
+        {
+          "fecha": "2026-11-18",
+          "cierre": 9.69
+        },
+        {
+          "fecha": "2026-11-19",
+          "cierre": 9.2
+        },
+        {
+          "fecha": "2026-11-20",
+          "cierre": 9.18
+        },
+        {
+          "fecha": "2026-11-23",
+          "cierre": 9.66
+        },
+        {
+          "fecha": "2026-11-24",
+          "cierre": 10.15
+        },
+        {
+          "fecha": "2026-11-25",
+          "cierre": 10.08
+        },
+        {
+          "fecha": "2026-11-27",
+          "cierre": 11.13
+        },
+        {
+          "fecha": "2026-11-30",
+          "cierre": 10.13
+        },
+        {
+          "fecha": "2026-12-01",
+          "cierre": 10.12
+        },
+        {
+          "fecha": "2026-12-02",
+          "cierre": 12.83
+        },
+        {
+          "fecha": "2026-12-03",
+          "cierre": 14.47
+        },
+        {
+          "fecha": "2026-12-04",
+          "cierre": 14.1
+        },
+        {
+          "fecha": "2026-12-07",
+          "cierre": 14.69
+        },
+        {
+          "fecha": "2026-12-08",
+          "cierre": 14.21
+        },
+        {
+          "fecha": "2026-12-09",
+          "cierre": 14.92
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 15.73
+        }
+      ],
+      "noticias": [
+        {
+          "titulo": "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/maase-maas-stock-looks-stretched-211333813.html",
+          "fuente": "Simply Wall St."
+        },
+        {
+          "titulo": "Maase (MAAS) Secures $50 Million Private Placement",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/maase-maas-secures-50-million-171653043.html",
+          "fuente": "Simply Wall St."
+        },
+        {
+          "titulo": "Maase (MAAS) Wins New AI Contract, Is The Valuation Premium Already Too High?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/maase-maas-wins-ai-contract-161746118.html",
+          "fuente": "Simply Wall St."
+        },
+        {
+          "titulo": "Maase (MAAS) Stock Looks Fully Priced Following A New AI Services Deal",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/maase-maas-stock-looks-fully-011230615.html",
+          "fuente": "Simply Wall St."
+        },
+        {
+          "titulo": "Maase (MAAS) Valuation Check After Sharp 30 Day Share Price Surge",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/maase-maas-valuation-check-sharp-081049392.html",
+          "fuente": "Simply Wall St."
+        }
+      ],
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "Nuevos contratos en inteligencia artificial y una fuerte inyección de capital se enfrentan a dudas sobre si el valor cotiza demasiado caro.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "Las advertencias sobre una valoración exigida tras la subida reciente podrían frenar las ganancias, consolidando el precio de forma lateral a corto plazo. Es una lectura de prensa sin garantías de ocurrencia."
+    },
+    {
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "ticker": "VSNT",
+      "sector": "Tendencia del día",
+      "precio_al_momento_del_analisis": 37.51,
+      "historial_precios": [
+        {
+          "fecha": "2026-10-29",
+          "cierre": 31.0
+        },
+        {
+          "fecha": "2026-10-30",
+          "cierre": 31.42
+        },
+        {
+          "fecha": "2026-11-02",
+          "cierre": 32.34
+        },
+        {
+          "fecha": "2026-11-03",
+          "cierre": 32.69
+        },
+        {
+          "fecha": "2026-11-04",
+          "cierre": 33.98
+        },
+        {
+          "fecha": "2026-11-05",
+          "cierre": 34.0
+        },
+        {
+          "fecha": "2026-11-06",
+          "cierre": 33.69
+        },
+        {
+          "fecha": "2026-11-09",
+          "cierre": 35.09
+        },
+        {
+          "fecha": "2026-11-10",
+          "cierre": 34.93
+        },
+        {
+          "fecha": "2026-11-11",
+          "cierre": 36.14
+        },
+        {
+          "fecha": "2026-11-12",
+          "cierre": 35.54
+        },
+        {
+          "fecha": "2026-11-13",
+          "cierre": 35.94
+        },
+        {
+          "fecha": "2026-11-16",
+          "cierre": 36.87
+        },
+        {
+          "fecha": "2026-11-17",
+          "cierre": 36.4
+        },
+        {
+          "fecha": "2026-11-18",
+          "cierre": 35.94
+        },
+        {
+          "fecha": "2026-11-19",
+          "cierre": 35.6
+        },
+        {
+          "fecha": "2026-11-20",
+          "cierre": 33.7
+        },
+        {
+          "fecha": "2026-11-23",
+          "cierre": 34.07
+        },
+        {
+          "fecha": "2026-11-24",
+          "cierre": 35.06
+        },
+        {
+          "fecha": "2026-11-25",
+          "cierre": 35.31
+        },
+        {
+          "fecha": "2026-11-27",
+          "cierre": 35.75
+        },
+        {
+          "fecha": "2026-11-30",
+          "cierre": 35.83
+        },
+        {
+          "fecha": "2026-12-01",
+          "cierre": 36.49
+        },
+        {
+          "fecha": "2026-12-02",
+          "cierre": 35.39
+        },
+        {
+          "fecha": "2026-12-03",
+          "cierre": 34.68
+        },
+        {
+          "fecha": "2026-12-04",
+          "cierre": 35.19
+        },
+        {
+          "fecha": "2026-12-07",
+          "cierre": 35.84
+        },
+        {
+          "fecha": "2026-12-08",
+          "cierre": 35.11
+        },
+        {
+          "fecha": "2026-12-09",
+          "cierre": 35.78
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 37.51
+        }
+      ],
+      "noticias": [
+        {
+          "titulo": "Mario Gabelli’s Top 10 Dividend Picks for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mario-gabelli-top-10-dividend-181251380.html",
+          "fuente": "Insider Monkey"
+        },
+        {
+          "titulo": "The New York Times Builds Lifestyle Portfolio With Letterboxd Deal",
+          "link": "https://finance.yahoo.com/media-advertising/articles/york-times-builds-lifestyle-portfolio-145600881.html",
+          "fuente": "Zacks"
+        },
+        {
+          "titulo": "VSNT vs. DIS: Which Stock Is the Better Value Option?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/vsnt-vs-dis-stock-better-154003627.html",
+          "fuente": "Zacks"
+        },
+        {
+          "titulo": "Versant Media (VSNT) Stock Is Up 5.3% Today Without Company News",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/versant-media-vsnt-stock-5-210118584.html",
+          "fuente": "GuruFocus.com"
+        },
+        {
+          "titulo": "Wall Street Analysts Think Versant (VSNT) Could Surge 28.72%: Read This Before Placing a Bet",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-versant-135503732.html",
+          "fuente": "Zacks"
+        }
+      ],
+      "noticias_sentimiento": "positivo",
+      "noticias_resumen": "Recomendaciones favorables de analistas y subidas en el día sin noticias negativas respaldan el interés por la acción.",
+      "noticias_perspectiva": "alcista",
+      "noticias_prediccion": "Las proyecciones de analistas que anticipan un margen de subida superior al 28% podrían motivar un movimiento al alza en el corto plazo. Recuerda que los objetivos de analistas no aseguran el rendimiento real."
     },
     {
       "hay_señal": true,
       "tipo_setup": "momentum",
       "direccion": "short",
-      "confianza": "baja",
-      "entrada": 108.8,
-      "stop_loss": 117.5,
-      "objetivo": 91.4,
+      "confianza": "alta",
+      "entrada": 24.94,
+      "stop_loss": 26.94,
+      "objetivo": 20.94,
       "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio se movió -6.74% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
-      "ticker": "FROG",
+      "razon": "El precio se movió -26.99% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
+      "ticker": "BIRK",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 108.8,
+      "precio_al_momento_del_analisis": 24.94,
       "historial_precios": [
         {
-          "fecha": "2026-10-28",
-          "cierre": 100.47
-        },
-        {
           "fecha": "2026-10-29",
-          "cierre": 98.83
+          "cierre": 33.39
         },
         {
           "fecha": "2026-10-30",
-          "cierre": 94.39
+          "cierre": 33.43
         },
         {
           "fecha": "2026-11-02",
-          "cierre": 85.11
+          "cierre": 35.54
         },
         {
           "fecha": "2026-11-03",
-          "cierre": 88.49
+          "cierre": 35.53
         },
         {
           "fecha": "2026-11-04",
-          "cierre": 86.34
+          "cierre": 37.27
         },
         {
           "fecha": "2026-11-05",
-          "cierre": 74.62
+          "cierre": 37.1
         },
         {
           "fecha": "2026-11-06",
-          "cierre": 100.98
+          "cierre": 37.32
         },
         {
           "fecha": "2026-11-09",
-          "cierre": 108.18
+          "cierre": 38.72
         },
         {
           "fecha": "2026-11-10",
-          "cierre": 103.55
+          "cierre": 37.27
         },
         {
           "fecha": "2026-11-11",
-          "cierre": 109.51
+          "cierre": 36.61
         },
         {
           "fecha": "2026-11-12",
-          "cierre": 110.6
+          "cierre": 35.7
         },
         {
           "fecha": "2026-11-13",
-          "cierre": 113.6
+          "cierre": 36.3
         },
         {
           "fecha": "2026-11-16",
-          "cierre": 109.94
+          "cierre": 35.61
         },
         {
           "fecha": "2026-11-17",
-          "cierre": 105.1
+          "cierre": 34.86
         },
         {
           "fecha": "2026-11-18",
-          "cierre": 114.38
+          "cierre": 36.08
         },
         {
           "fecha": "2026-11-19",
-          "cierre": 109.27
+          "cierre": 34.38
         },
         {
           "fecha": "2026-11-20",
-          "cierre": 100.96
+          "cierre": 33.49
         },
         {
           "fecha": "2026-11-23",
-          "cierre": 106.66
+          "cierre": 34.48
         },
         {
           "fecha": "2026-11-24",
-          "cierre": 104.57
+          "cierre": 35.24
         },
         {
           "fecha": "2026-11-25",
-          "cierre": 104.85
+          "cierre": 35.73
         },
         {
           "fecha": "2026-11-27",
-          "cierre": 111.52
+          "cierre": 36.31
         },
         {
           "fecha": "2026-11-30",
-          "cierre": 116.89
+          "cierre": 34.48
         },
         {
           "fecha": "2026-12-01",
-          "cierre": 113.11
+          "cierre": 33.99
         },
         {
           "fecha": "2026-12-02",
-          "cierre": 116.66
+          "cierre": 33.79
         },
         {
           "fecha": "2026-12-03",
-          "cierre": 119.14
+          "cierre": 34.16
         },
         {
           "fecha": "2026-12-04",
-          "cierre": 120.1
+          "cierre": 33.28
         },
         {
           "fecha": "2026-12-07",
-          "cierre": 111.31
+          "cierre": 32.66
         },
         {
           "fecha": "2026-12-08",
-          "cierre": 119.79
+          "cierre": 32.14
         },
         {
           "fecha": "2026-12-09",
-          "cierre": 108.8
+          "cierre": 32.5
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 24.94
         }
       ],
       "noticias": [
         {
-          "titulo": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock",
-          "link": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-ai-020900933.html",
+          "titulo": "Birkenstock stock tumbles to all-time low as shoe maker forecasts slowing growth in 2027",
+          "link": "https://finance.yahoo.com/markets/article/birkenstock-stock-tumbles-to-all-time-low-as-shoe-maker-forecasts-slowing-growth-in-2027-164730474.html",
+          "fuente": "Yahoo Finance"
+        },
+        {
+          "titulo": "Birkenstock (BIRK) Stock May Be Undervalued Following A Cautious 2027 Outlook",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/birkenstock-birk-stock-may-undervalued-190714523.html",
           "fuente": "Simply Wall St."
         },
         {
-          "titulo": "JFrog (FROG) Wins Enterprise Traction, Is The Upside Already Priced In?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jfrog-frog-wins-enterprise-traction-211558085.html",
-          "fuente": "Simply Wall St."
-        },
-        {
-          "titulo": "These Backpedaling IBD 50 Stocks Grapple With Sell Signals",
-          "link": "https://www.investors.com/stock-lists/ibd-50/stocks-to-sell-ibd-50-markets-trading-investing/?src=A00220&yptr=yahoo",
-          "fuente": "Investor's Business Daily"
-        },
-        {
-          "titulo": "JFrog's 2027 Outlook: Strong Enterprise Adoption Signals a Widening Moat",
-          "link": "https://www.fool.com/coverage/moneyball/2026/11/25/jfrog-s-2027-outlook-strong-enterprise-adoption-signals-a-widening-moat/",
+          "titulo": "Why Birkenstock Plunged Today",
+          "link": "https://www.fool.com/investing/2026/12/10/why-birkenstock-plunged-today/",
           "fuente": "Motley Fool"
         },
         {
-          "titulo": "This Software Name Shows Why AI Bets Are Paying Off Even Now",
-          "link": "https://www.investors.com/research/ai-stock-jfrog-frog-cloud/?src=A00220&yptr=yahoo",
-          "fuente": "Investor's Business Daily"
+          "titulo": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+          "link": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+          "fuente": "Marketing Dive"
+        },
+        {
+          "titulo": "Birkenstock Stock Has The Bull Case Changed After Soft 2027 Guidance",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/birkenstock-stock-bull-case-changed-181023560.html",
+          "fuente": "Simply Wall St."
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Se beneficia de la creciente demanda de inteligencia artificial y registra una sólida adopción empresarial.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Su alineación con el ciclo favorable de la inteligencia artificial apoya un clima comprador. Es razonable esperar una tendencia alcista en el precio durante las próximas jornadas según la prensa. Esta apreciación es un análisis de noticias y no una garantía."
+      "noticias_sentimiento": "negativo",
+      "noticias_resumen": "La acción cayó a mínimos históricos debido a proyecciones de crecimiento desacelerado para el próximo año.",
+      "noticias_perspectiva": "bajista",
+      "noticias_prediccion": "El impacto del flojo pronóstico corporativo continuará pesando negativamente en el ánimo de los inversores en el corto plazo. Hay que destacar que este análisis parte de noticias puntuales y no es una certeza."
+    },
+    {
+      "hay_señal": true,
+      "tipo_setup": "momentum",
+      "direccion": "short",
+      "confianza": "alta",
+      "entrada": 5.07,
+      "stop_loss": 5.48,
+      "objetivo": 4.25,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio se movió -21.35% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
+      "ticker": "UEC",
+      "sector": "Tendencia del día",
+      "precio_al_momento_del_analisis": 5.07,
+      "historial_precios": [
+        {
+          "fecha": "2026-10-29",
+          "cierre": 8.15
+        },
+        {
+          "fecha": "2026-10-30",
+          "cierre": 7.71
+        },
+        {
+          "fecha": "2026-11-02",
+          "cierre": 7.51
+        },
+        {
+          "fecha": "2026-11-03",
+          "cierre": 7.56
+        },
+        {
+          "fecha": "2026-11-04",
+          "cierre": 7.19
+        },
+        {
+          "fecha": "2026-11-05",
+          "cierre": 6.48
+        },
+        {
+          "fecha": "2026-11-06",
+          "cierre": 6.92
+        },
+        {
+          "fecha": "2026-11-09",
+          "cierre": 7.62
+        },
+        {
+          "fecha": "2026-11-10",
+          "cierre": 7.17
+        },
+        {
+          "fecha": "2026-11-11",
+          "cierre": 7.23
+        },
+        {
+          "fecha": "2026-11-12",
+          "cierre": 6.8
+        },
+        {
+          "fecha": "2026-11-13",
+          "cierre": 6.66
+        },
+        {
+          "fecha": "2026-11-16",
+          "cierre": 6.13
+        },
+        {
+          "fecha": "2026-11-17",
+          "cierre": 6.07
+        },
+        {
+          "fecha": "2026-11-18",
+          "cierre": 5.92
+        },
+        {
+          "fecha": "2026-11-19",
+          "cierre": 5.76
+        },
+        {
+          "fecha": "2026-11-20",
+          "cierre": 5.3
+        },
+        {
+          "fecha": "2026-11-23",
+          "cierre": 5.84
+        },
+        {
+          "fecha": "2026-11-24",
+          "cierre": 5.57
+        },
+        {
+          "fecha": "2026-11-25",
+          "cierre": 5.69
+        },
+        {
+          "fecha": "2026-11-27",
+          "cierre": 5.98
+        },
+        {
+          "fecha": "2026-11-30",
+          "cierre": 6.18
+        },
+        {
+          "fecha": "2026-12-01",
+          "cierre": 6.39
+        },
+        {
+          "fecha": "2026-12-02",
+          "cierre": 6.38
+        },
+        {
+          "fecha": "2026-12-03",
+          "cierre": 6.44
+        },
+        {
+          "fecha": "2026-12-04",
+          "cierre": 6.08
+        },
+        {
+          "fecha": "2026-12-07",
+          "cierre": 5.91
+        },
+        {
+          "fecha": "2026-12-08",
+          "cierre": 6.03
+        },
+        {
+          "fecha": "2026-12-09",
+          "cierre": 6.0
+        },
+        {
+          "fecha": "2026-12-10",
+          "cierre": 5.07
+        }
+      ],
+      "noticias": [
+        {
+          "titulo": "Uranium Energy Q1 Earnings Call Highlights",
+          "link": "https://www.marketbeat.com/instant-alerts/transcript-uranium-energy-q1-earnings-call-highlights-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "fuente": "MarketBeat"
+        },
+        {
+          "titulo": "Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ...",
+          "link": "https://finance.yahoo.com/news/uranium-energy-corp-uec-q1-182023653.html",
+          "fuente": "GuruFocus.com"
+        },
+        {
+          "titulo": "Cameco Falls 4% as Uranium Stocks Slide Despite Demand “The Strongest We Have Seen in Decades”",
+          "link": "https://www.tikr.com/blog/cameco-falls-4-as-uranium-stocks-slide-despite-demand-the-strongest-we-have-seen-in-decades?ref=yahoofinance&tlnk=yf-261210-hgpv8cf2",
+          "fuente": "TIKR"
+        },
+        {
+          "titulo": "Uranium Energy’s Production Shortfall Sends Its Stock Tumbling",
+          "link": "https://www.barrons.com/articles/uranium-energys-earnings-stock-price-3d35b9bb?siteid=yhoof2&yptr=yahoo",
+          "fuente": "Barrons.com"
+        },
+        {
+          "titulo": "Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand ‘the Strongest We Have Seen in Decades.’ Oklo and NuScale Power Are Sliding Too",
+          "link": "https://247wallst.com/investing/2026/12/10/uranium-energy-just-tumbled-16-despite-ceo-amir-adnani-calling-uranium-demand-the-strongest-we-have-seen-in-decades-oklo-and-nuscale-power-are-sliding-too/",
+          "fuente": "24/7 Wall St."
+        }
+      ],
+      "noticias_sentimiento": "negativo",
+      "noticias_resumen": "Una caída drástica del 16% provocada por problemas en los niveles de producción nubla las noticias de alta demanda de uranio.",
+      "noticias_perspectiva": "bajista",
+      "noticias_prediccion": "Los errores de producción parecen pesar más en el mercado que la demanda general, manteniendo el sesgo vendedor en las próximas jornadas. Esta apreciación es únicamente el resultado del análisis de los titulares."
     }
   ]
 }
