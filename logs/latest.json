@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T22:44:28.677432+00:00",
+  "actualizado": "2026-12-18T02:08:29.470565+00:00",
   "resultados": [
     {
       "hay_señal": false,
@@ -10,10 +10,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "AAPL",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": 328.73,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -133,7 +133,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 328.73
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -143,44 +143,44 @@
           "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
-          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/",
+          "titulo": "What Micron Technology (MU) Said on Its Q1 Earnings Call",
+          "link": "https://www.marketbeat.com/instant-alerts/transcript-what-micron-technology-mu-said-on-its-q1-earnings-call-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "fuente": "MarketBeat"
+        },
+        {
+          "titulo": "Micron Technology Q1 Earnings Call Highlights",
+          "link": "https://www.marketbeat.com/instant-alerts/transcript-micron-technology-q1-earnings-call-highlights-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "fuente": "MarketBeat"
+        },
+        {
+          "titulo": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/",
           "fuente": "24/7 Wall St."
         },
         {
-          "titulo": "Joel Greenblatt Wrote ‘The Little Book That Beats the Market.’ His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
-          "link": "https://247wallst.com/investing/etf/2026/12/17/joel-greenblatt-wrote-the-little-book-that-beats-the-market-his-firm-runs-an-sp-500-etf-that-has-averaged-about-13-a-year-since-2020/",
-          "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
-          "link": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html",
-          "fuente": "Yahoo Finance Video"
-        },
-        {
-          "titulo": "Micron stock falls despite handily topping estimates amid high expectations",
-          "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
-          "fuente": "Yahoo Finance"
+          "titulo": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html",
+          "fuente": "Simply Wall St."
         }
       ],
-      "noticias_sentimiento": "negativo",
-      "noticias_resumen": "Los titulares destacan riesgos serios a futuro y la necesidad de estabilización en el mercado.",
-      "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "Con base en las noticias, la acción de Apple enfrenta advertencias sobre riesgos futuros y un contexto de mercado prudente. Esto podría presionar el precio a la baja en los próximos días. Recordá que esto es solo una lectura del sentimiento de los titulares y no una certeza financiera."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "hay_señal": true,
+      "tipo_setup": "reversion",
+      "direccion": "long",
+      "confianza": "media",
+      "entrada": NaN,
+      "stop_loss": NaN,
+      "objetivo": NaN,
+      "ratio_riesgo_beneficio": NaN,
+      "razon": "El RSI está en 27.8, una zona de sobreventa que históricamente anticipa un posible giro.",
       "ticker": "MSFT",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": 439.2,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -300,7 +300,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 439.2
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -310,30 +310,30 @@
           "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
-          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/",
-          "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "Nebius Soars 10% as Anthropic’s $17 Billion Chip Loan Talks Lift Neoclouds",
-          "link": "https://www.tikr.com/blog/nebius-soars-10-as-anthropics-17-billion-chip-loan-talks-lift-neoclouds?ref=yahoofinance&tlnk=yf-261217-4rm7gv4c",
+          "titulo": "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+          "link": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m",
           "fuente": "TIKR"
         },
         {
-          "titulo": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-          "fuente": "Investor's Business Daily"
+          "titulo": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-fair-231725926.html",
+          "fuente": "Simply Wall St."
         },
         {
-          "titulo": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/17/ionq-vs-soundhound-ai-is-the-quantum-computing-or-artificial-intelligence-stock-the-better-buy-for-2027/",
+          "titulo": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
+          "link": "https://www.thestreet.com/crypto/markets/raydium-executive-says-pairing-meme-coins-with-tokenized-stocks-brought-wall-street-to-traders-without-brokerage-accounts",
+          "fuente": "TheStreet"
+        },
+        {
+          "titulo": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/",
           "fuente": "Motley Fool"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Destacan su potencial líder en ciberseguridad y el impulso general de la inteligencia artificial.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Las noticias muestran a Microsoft en una posición fuerte en ciberseguridad y beneficiándose del entusiasmo alrededor de la IA. Debido a esto, el precio podría inclinarse al alza en el corto plazo. Es una lectura basada únicamente en titulares y no una garantía de rendimiento."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -344,10 +344,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "NVDA",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": 137.77,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -467,13 +467,18 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 137.77
+          "cierre": NaN
         }
       ],
       "noticias": [
         {
           "titulo": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
           "link": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
+          "fuente": "Yahoo Finance Video"
+        },
+        {
+          "titulo": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+          "link": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
           "fuente": "Yahoo Finance Video"
         },
         {
@@ -490,31 +495,26 @@
           "titulo": "Takeaways from Lutnick testimony, economic warning signs on Wall Street",
           "link": "https://finance.yahoo.com/video/takeaways-from-lutnick-testimony-economic-warning-signs-on-wall-street-184333036.html",
           "fuente": "Yahoo Finance Video"
-        },
-        {
-          "titulo": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang",
-          "link": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html",
-          "fuente": "Yahoo Finance"
         }
       ],
-      "noticias_sentimiento": "negativo",
-      "noticias_resumen": "Predominan las tensiones regulatorias y llamados a investigaciones sobre sus ventas y su CEO.",
-      "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "Aunque el sector de inteligencia artificial muestra recuperación, los señalamientos del Senado y pedidos de investigación del Departamento de Justicia generan incertidumbre. Por ello, la acción podría tener un desempeño a la baja en el corto plazo. Tené en cuenta que esta es una interpretación informativa de las noticias y no un pronóstico seguro."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "hay_señal": true,
+      "tipo_setup": "reversion",
+      "direccion": "long",
+      "confianza": "media",
+      "entrada": NaN,
+      "stop_loss": NaN,
+      "objetivo": NaN,
+      "ratio_riesgo_beneficio": NaN,
+      "razon": "El RSI está en 25.9, una zona de sobreventa que históricamente anticipa un posible giro.",
       "ticker": "JPM",
       "sector": "Finanzas",
-      "precio_al_momento_del_analisis": 300.9,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -634,7 +634,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 300.9
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -665,9 +665,9 @@
         }
       ],
       "noticias_sentimiento": "neutral",
-      "noticias_resumen": "Hay un contraste entre críticas regulatorias y proyecciones de compra masiva por parte de sus estrategas.",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
       "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "La empresa enfrenta noticias contradictorias, con cuestionamientos del Departamento de Justicia por un lado y previsiones optimistas de compra de acciones por el otro. Ante este escenario balanceado, el precio podría mantenerse relativamente estable o lateral en los próximos días. Esto representa un análisis de titulares y no un consejo de inversión definitivo."
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -678,10 +678,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "V",
       "sector": "Finanzas",
-      "precio_al_momento_del_analisis": 423.64,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -801,7 +801,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 423.64
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -831,24 +831,24 @@
           "fuente": "Motley Fool"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Los titulares resaltan a la empresa como un activo sólido y defensivo con buen rendimiento reciente.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Las publicaciones destacan a Visa como una opción atractiva y resistente para los inversores aun ante caídas del mercado. Esta percepción favorable podría impulsar su precio a la suba en el corto plazo. Recordá que se trata de un análisis basado en titulares y no en un resultado garantizado."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "hay_señal": true,
+      "tipo_setup": "reversion",
+      "direccion": "long",
+      "confianza": "media",
+      "entrada": NaN,
+      "stop_loss": NaN,
+      "objetivo": NaN,
+      "ratio_riesgo_beneficio": NaN,
+      "razon": "El RSI está en 25.7, una zona de sobreventa que históricamente anticipa un posible giro.",
       "ticker": "XOM",
       "sector": "Energía",
-      "precio_al_momento_del_analisis": 150.13,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -968,10 +968,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 150.13
+          "cierre": NaN
         }
       ],
       "noticias": [
+        {
+          "titulo": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
+          "fuente": "Zacks"
+        },
         {
           "titulo": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval",
           "link": "https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-9-175606217.html",
@@ -991,31 +996,26 @@
           "titulo": "Samsung Stock Could Offer a 10% Dividend Yield in 2027",
           "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-stock-could-offer-10-164254646.html",
           "fuente": "GuruFocus.com"
-        },
-        {
-          "titulo": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
-          "link": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html",
-          "fuente": "Simply Wall St."
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Las noticias destacan la aprobación de un gran proyecto de gas y el interés fresco de los inversores.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El aval a su proyecto multimillonario en Papúa Nueva Guinea ha generado reacciones favorables y alzas recientes en la cotización. Esto sugiere que la acción podría mantener una inclinación alcista en los próximos días. Vale aclarar que esta estimación surge del tono de las noticias y no asegura un comportamiento real."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "hay_señal": true,
+      "tipo_setup": "reversion",
+      "direccion": "long",
+      "confianza": "media",
+      "entrada": NaN,
+      "stop_loss": NaN,
+      "objetivo": NaN,
+      "ratio_riesgo_beneficio": NaN,
+      "razon": "El RSI está en 27.6, una zona de sobreventa que históricamente anticipa un posible giro.",
       "ticker": "CVX",
       "sector": "Energía",
-      "precio_al_momento_del_analisis": 196.74,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1135,10 +1135,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 196.74
+          "cierre": NaN
         }
       ],
       "noticias": [
+        {
+          "titulo": "Here's Why Chevron (CVX) Gained But Lagged the Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-chevron-cvx-gained-214504055.html",
+          "fuente": "Zacks"
+        },
         {
           "titulo": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
           "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html",
@@ -1158,17 +1163,12 @@
           "titulo": "Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
           "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
           "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "Now Chevron Stock Is Becoming an AI Play",
-          "link": "https://247wallst.com/investing/2026/12/17/now-chevron-stock-is-becoming-an-ai-play/",
-          "fuente": "24/7 Wall St."
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Se beneficia del alza del petróleo, aprobaciones operativas y una nueva narrativa ligada a la IA.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La combinación de subas en el precio del petróleo por tensiones internacionales y su vinculación con proyectos energéticos para IA favorecen a la empresa. Por estas razones, la tendencia a corto plazo podría inclinarse al alza. Ten en cuenta que esto refleja únicamente la interpretación de noticias y no es una predicción infalible."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -1179,10 +1179,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "AMZN",
       "sector": "Consumo",
-      "precio_al_momento_del_analisis": 259.43,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1302,7 +1302,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 259.43
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -1322,20 +1322,20 @@
           "fuente": "Yahoo Finance"
         },
         {
-          "titulo": "New York City approves safety bill regulating Amazon package deliveries",
-          "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
-          "fuente": "Reuters"
+          "titulo": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
+          "link": "https://finance.yahoo.com/economy/policy/articles/amazon-faces-nyc-delivery-curbs-232854571.html",
+          "fuente": "Investing.com"
         },
         {
-          "titulo": "New York Hits Amazon With New Delivery Rules. A Bigger Crackdown Could Be Coming.",
-          "link": "https://www.barrons.com/articles/amazon-delivery-new-york-city-law-f52c9857?siteid=yhoof2&yptr=yahoo",
-          "fuente": "Barrons.com"
+          "titulo": "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
+          "link": "https://www.tikr.com/blog/amazons-mix-of-enterprise-frontier-models-and-custom-chips-is-underappreciated-by-the-market-per-eric-sheridan-time-to-buy?ref=yahoofinance&tlnk=yf-261217-cpj446gr",
+          "fuente": "TIKR"
         }
       ],
-      "noticias_sentimiento": "negativo",
-      "noticias_resumen": "Enfrenta severas presiones regulatorias en Nueva York y amenaza con retirar operaciones de la ciudad.",
-      "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "Las restricciones aprobadas en Nueva York y la tensión abierta entre la empresa y las autoridades locales generan inquietud entre los inversores. Es probable que esta situación ejerza presión a la baja sobre el precio en el corto plazo. Recordá que esto es solo una lectura del sentimiento periodístico sin garantías financieras."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -1346,10 +1346,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "KO",
       "sector": "Consumo",
-      "precio_al_momento_del_analisis": 92.79,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1469,7 +1469,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 92.79
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -1499,10 +1499,10 @@
           "fuente": "24/7 Wall St."
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Es señalada como un refugio seguro con buenos dividendos ante una eventual caída del mercado.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La visión de Coca-Cola como una inversión defensiva y estable atrae atención positiva en momentos de incertidumbre. Debido a este enfoque favorable, el precio de la acción podría mostrar una tendencia alcista cercana. Cabe destacar que esto se basa exclusivamente en las noticias publicadas y no representa certeza."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -1513,10 +1513,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "SPY",
       "sector": "Índices",
-      "precio_al_momento_del_analisis": 719.14,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1636,10 +1636,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 719.14
+          "cierre": NaN
         }
       ],
       "noticias": [
+        {
+          "titulo": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26",
+          "fuente": "Stocktwits"
+        },
         {
           "titulo": "The Dow’s ETF Pays Monthly. Its Checks Range From $0.11 to $1.41 a Share, and That Matters for Retirees",
           "link": "https://247wallst.com/investing/etf/2026/12/17/the-dows-etf-pays-monthly-its-checks-range-from-0-11-to-1-41-a-share-and-that-matters-for-retirees/",
@@ -1659,17 +1664,12 @@
           "titulo": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
           "link": "https://247wallst.com/investing/2026/12/17/ex-cisco-ceo-john-chambers-sees-up-to-40-odds-of-a-2027-recession/",
           "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "S&P 500 Nears A Slide Not Seen Since 1941",
-          "link": "https://www.trefis.com/stock/spy/articles/635644/sell-stocks-before-january-a-slide-not-seen-since-1941/2026-12-17",
-          "fuente": "Trefis"
         }
       ],
-      "noticias_sentimiento": "negativo",
-      "noticias_resumen": "Predominan las advertencias sobre probabilidades de recesión y una caída histórica en el índice S&P 500.",
-      "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "Las noticias sobre un posible retroceso histórico del mercado y el riesgo de recesión ensombrecen el panorama del fondo. Esta acumulación de señales negativas sugiere un sesgo a la baja en el precio para los próximos días. Tomá esto como un análisis de los titulares y no como una proyección absoluta."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -1680,10 +1680,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "QQQ",
       "sector": "Índices",
-      "precio_al_momento_del_analisis": 667.39,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1803,10 +1803,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 667.39
+          "cierre": NaN
         }
       ],
       "noticias": [
+        {
+          "titulo": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/",
+          "fuente": "24/7 Wall St."
+        },
         {
           "titulo": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
           "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html",
@@ -1826,31 +1831,26 @@
           "titulo": "2 Semiconductor ETFs to Watch for Outsized Volume in Trading",
           "link": "https://finance.yahoo.com/markets/stocks/articles/2-semiconductor-etfs-watch-outsized-151700016.html",
           "fuente": "Zacks"
-        },
-        {
-          "titulo": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
-          "link": "https://247wallst.com/investing/2026/12/17/retirees-who-thought-three-index-funds-made-them-bulletproof-just-triple-dipped-into-two-stocks-in-free-fall/",
-          "fuente": "24/7 Wall St."
         }
       ],
-      "noticias_sentimiento": "negativo",
-      "noticias_resumen": "Se reportan ventas forzadas de activos con pérdidas y advertencias sobre acciones tecnológicas en caída.",
-      "noticias_perspectiva": "bajista",
-      "noticias_prediccion": "El fondo debe desprenderse de posiciones desvalorizadas como CoreWeave mientras surgen alertas sobre acciones en caída libre dentro del sector. Esta dinámica podría empujar la cotización hacia abajo a corto plazo. Recordá que este análisis proviene únicamente de las noticias y no es una predicción garantizada."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "ruptura",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 12.73,
-      "stop_loss": 11.71,
-      "objetivo": 14.77,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 2.2x el promedio, lo que sugiere que compradores fuertes están entrando.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "AGLT",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 12.73,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1970,10 +1970,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 12.73
+          "cierre": NaN
         }
       ],
       "noticias": [
+        {
+          "titulo": "Agility Robotics Soars 24% on Upbeat Update Touting $9 Billion Humanoid Robot Opportunity",
+          "link": "https://www.tikr.com/blog/agility-robotics-soars-24-on-upbeat-update-touting-9-billion-humanoid-robot-opportunity?ref=yahoofinance&tlnk=yf-261217-9wxwgvcq",
+          "fuente": "TIKR"
+        },
         {
           "titulo": "Agility Stock Soars on a $9 Billion Case for Humanoid Robots",
           "link": "https://www.barrons.com/articles/agility-robotics-stock-price-humanoid-robots-demand-43a65100?siteid=yhoof2&yptr=yahoo",
@@ -1993,17 +1998,12 @@
           "titulo": "Agility Robotics (AGLT) Climbs 22% Ahead of This Week’s Business Updates",
           "link": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-climbs-22-030931569.html",
           "fuente": "Insider Monkey"
-        },
-        {
-          "titulo": "Agility Robotics (AGLT) Shares Suddenly Explode. Here’s Why",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html",
-          "fuente": "Insider Monkey"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "La acción experimentó fuertes disparadas de precio impulsada por el entusiasmo en la robótica humanoide.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El enorme volumen de compras y las subas de más del 20% y 40% reflejan un fuerte impulso positivo alrededor de sus avances en robótica. Aunque existen dudas sobre su valuación, la tendencia de corto plazo parece continuar hacia el alza. Tené en cuenta que esta apreciación surge de la lectura de titulares y no asegura resultados."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -2014,10 +2014,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "BMNR",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 12.51,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2137,7 +2137,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 12.51
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -2167,10 +2167,10 @@
           "fuente": "Zacks"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "La recuperación de Bitcoin y el optimismo en el sector fintech benefician su perspectiva general.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La vuelta de Bitcoin a niveles más altos y la mirada optimista genera un clima favorable para las empresas vinculadas al ecosistema cripto. Por este motivo, el precio podría inclinarse positivamente en el corto plazo. Aclaramos que esto es un resumen del tono de las noticias y no un pronóstico seguro."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -2181,10 +2181,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "GLXY",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 10.48,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2304,7 +2304,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 10.48
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -2335,23 +2335,23 @@
         }
       ],
       "noticias_sentimiento": "neutral",
-      "noticias_resumen": "El rebote de Bitcoin brinda respaldo, pero los recortes de inversión en infraestructura nublan el panorama.",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
       "noticias_perspectiva": "lateral",
-      "noticias_prediccion": "Por un lado, la recuperación de Bitcoin aporta entusiasmo generalizado al sector cripto, pero por otro, la reducción de gasto en infraestructuras genera cautela. Ante fuerzas contrapuestas, la cotización podría moverse de forma lateral en los próximos días. Esto es una lectura informativa de titulares y no constituye una garantía."
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "momentum",
-      "direccion": "long",
-      "confianza": "alta",
-      "entrada": 107.14,
-      "stop_loss": 98.57,
-      "objetivo": 124.28,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio se movió 23.46% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "CRDO",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 107.14,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2471,10 +2471,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 107.14
+          "cierre": NaN
         }
       ],
       "noticias": [
+        {
+          "titulo": "Credo Stock Gets New Bullish Coverage As AI Optical Demand Draws Attention",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/credo-stock-gets-bullish-coverage-001441996.html",
+          "fuente": "Simply Wall St."
+        },
         {
           "titulo": "Credo Soars 12% as Anthropic’s $17 Billion Nvidia Chip Hunt Extends Chip Rally",
           "link": "https://www.tikr.com/blog/credo-soars-12-as-anthropics-17-billion-nvidia-chip-hunt-extends-chip-rally?ref=yahoofinance&tlnk=yf-261217-mqqf77v4",
@@ -2494,17 +2499,12 @@
           "titulo": "“Hold Our Nose and Own Nvidia”: Bernstein’s Stacy Rasgon Says Even a 30% Revenue Cut Leaves It Cheap",
           "link": "https://www.tikr.com/blog/hold-our-nose-and-own-nvidia-bernsteins-stacy-rasgon-says-even-a-30-revenue-cut-leaves-it-cheap?ref=yahoofinance&tlnk=yf-261217-gxgj38gw",
           "fuente": "TIKR"
-        },
-        {
-          "titulo": "Why Credo Technology Stock Soared on Wednesday",
-          "link": "https://www.fool.com/investing/2026/12/16/why-credo-technology-stock-soared-on-wednesday/",
-          "fuente": "Motley Fool"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "La acción repuntó con fuerza recientemente gracias al impulso de acuerdos y proyectos vinculados a IA.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Las subas del 12% motivadas por el despliegue de chips de IA le otorgan un impulso fresco a la cotización a corto plazo. A pesar de haber caído en meses anteriores, las noticias recientes apoyan una inclinación alcista para los próximos días. Considerá que es una interpretación de noticias y no una predicción financiera infalible."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -2515,10 +2515,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "ALAB",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 237.81,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2638,10 +2638,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 237.81
+          "cierre": NaN
         }
       ],
       "noticias": [
+        {
+          "titulo": "Astera Labs (ALAB) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth And Risks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-alab-stock-sees-231655028.html",
+          "fuente": "Simply Wall St."
+        },
         {
           "titulo": "Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”",
           "link": "https://www.tikr.com/blog/wolfspeed-soars-36-on-600-million-micron-deal-a-defining-step?ref=yahoofinance&tlnk=yf-261217-7fm63ff8",
@@ -2661,17 +2666,12 @@
           "titulo": "Astera Labs Soars 9% as Chip Rally Extends on Anthropic’s $17 Billion Nvidia Chip Debt Talks",
           "link": "https://www.tikr.com/blog/astera-labs-soars-9-as-chip-rally-extends-on-anthropics-17-billion-nvidia-chip-debt-talks?ref=yahoofinance&tlnk=yf-261217-wm93m7qq",
           "fuente": "TIKR"
-        },
-        {
-          "titulo": "Credo vs. Astera Labs: Which AI Connectivity Stock Has More Upside?",
-          "link": "https://finance.yahoo.com/technology/ai/articles/credo-vs-astera-labs-ai-143100733.html",
-          "fuente": "Zacks"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Calificada como una nueva opción de compra mientras su cotización sube respaldada por el sector de IA.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "El interés renovado de los analistas que la consideran una buena compra y su reciente suba del 9% crean un ambiente optimista. Esto hace pensar que el precio podría seguir una trayectoria alcista en el corto plazo. Cabe recordar que este análisis responde solo a titulares y no a una certeza del mercado."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -2682,10 +2682,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "PENG",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 43.29,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2805,7 +2805,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 43.29
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -2835,24 +2835,24 @@
           "fuente": "Zacks"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Un volumen récord de pedidos pendientes y el lanzamiento de nuevos productos mejoran sus perspectivas.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La posibilidad de sostener ingresos con un historial récord de órdenes de compra y el lanzamiento de nuevas tecnologías apoyan el optimismo. Debido a estos factores, el precio podría buscar terreno alcista en los próximos días. Vale remarcar que esto se basa en la lectura periodística y no garantiza resultados."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "momentum",
-      "direccion": "short",
-      "confianza": "baja",
-      "entrada": 90.87,
-      "stop_loss": 98.14,
-      "objetivo": 76.33,
-      "ratio_riesgo_beneficio": 2.0,
-      "razon": "El precio se movió -9.62% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "GRAL",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 90.87,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2972,7 +2972,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 90.87
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -3002,10 +3002,10 @@
           "fuente": "Investor's Business Daily"
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "La aprobación regulatoria de su test para detección de cáncer impulsó subas significativas en el título.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "Obtener el visto bueno de la FDA para su prueba clínica generó un salto cercano al 12% en el valor de la acción. Con este hito positivo, es probable que la cotización mantenga una tendencia alcista a corto plazo. Recordá que esta evaluación se limita a los titulares y no asegura ganancias."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
       "hay_señal": false,
@@ -3016,10 +3016,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
+      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
       "ticker": "FA",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": 19.97,
+      "precio_al_momento_del_analisis": NaN,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -3139,7 +3139,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": 19.97
+          "cierre": NaN
         }
       ],
       "noticias": [
@@ -3169,10 +3169,10 @@
           "fuente": "Simply Wall St."
         }
       ],
-      "noticias_sentimiento": "positivo",
-      "noticias_resumen": "Recibió una mejora de calificación a compra fuerte tras acelerar sus ingresos y ganancias.",
-      "noticias_perspectiva": "alcista",
-      "noticias_prediccion": "La aceleración en el crecimiento de sus ingresos y el respaldo de grandes fondos mediante compras importantes respaldan la perspectiva de la acción. Esto sugiere que el precio podría encaminarse al alza en los próximos días. Tené presente que se trata de un análisis de titulares y no de un resultado certero."
+      "noticias_sentimiento": "neutral",
+      "noticias_resumen": "No se pudo analizar el sentimiento después de reintentar.",
+      "noticias_perspectiva": "lateral",
+      "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     }
   ]
 }
