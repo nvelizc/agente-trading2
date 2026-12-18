@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T02:08:29.470565+00:00",
+  "actualizado": "2026-12-18T09:27:30.141300+00:00",
   "resultados": [
     {
       "hay_señal": false,
@@ -10,10 +10,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "AAPL",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 328.73,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -133,34 +133,34 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 328.73
         }
       ],
       "noticias": [
         {
-          "titulo": "Apple stock could be in serious trouble in 2027 as these risks loom",
-          "link": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html",
+          "titulo": "Micron stock falls despite handily topping estimates amid high expectations",
+          "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
           "fuente": "Yahoo Finance"
+        },
+        {
+          "titulo": "Oracle, Micron Results Boost AI Sentiment — Nvidia Still Under Scanner As More CEO Affairs Come To Light",
+          "link": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-boost-ai-sentiment-nvidia-still-under-scanner-as-more-ceo-affairs-come-to-light/cNdd17kRaPq",
+          "fuente": "Stocktwits"
+        },
+        {
+          "titulo": "Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
+          "link": "https://stocktwits.com/news-articles/markets/equity/apple-emerged-as-the-unexpected-big-tech-winner-it-now-has-big-plans-for-2027/cNdd0W6RaPY",
+          "fuente": "Stocktwits"
+        },
+        {
+          "titulo": "Asian stock markets head into weekend on AI-backed rally",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html",
+          "fuente": "AFP"
         },
         {
           "titulo": "What Micron Technology (MU) Said on Its Q1 Earnings Call",
           "link": "https://www.marketbeat.com/instant-alerts/transcript-what-micron-technology-mu-said-on-its-q1-earnings-call-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
           "fuente": "MarketBeat"
-        },
-        {
-          "titulo": "Micron Technology Q1 Earnings Call Highlights",
-          "link": "https://www.marketbeat.com/instant-alerts/transcript-micron-technology-q1-earnings-call-highlights-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "fuente": "MarketBeat"
-        },
-        {
-          "titulo": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
-          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/",
-          "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html",
-          "fuente": "Simply Wall St."
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -169,18 +169,18 @@
       "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "reversion",
-      "direccion": "long",
-      "confianza": "media",
-      "entrada": NaN,
-      "stop_loss": NaN,
-      "objetivo": NaN,
-      "ratio_riesgo_beneficio": NaN,
-      "razon": "El RSI está en 27.8, una zona de sobreventa que históricamente anticipa un posible giro.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "MSFT",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 439.2,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -300,7 +300,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 439.2
         }
       ],
       "noticias": [
@@ -310,24 +310,24 @@
           "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
-          "link": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m",
-          "fuente": "TIKR"
+          "titulo": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+          "link": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/",
+          "fuente": "Motley Fool"
         },
         {
-          "titulo": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-fair-231725926.html",
+          "titulo": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
+          "link": "https://finance.yahoo.com/technology/ai/articles/claude-hr-ai-could-game-051413865.html",
           "fuente": "Simply Wall St."
         },
         {
-          "titulo": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
-          "link": "https://www.thestreet.com/crypto/markets/raydium-executive-says-pairing-meme-coins-with-tokenized-stocks-brought-wall-street-to-traders-without-brokerage-accounts",
+          "titulo": "Businesses have a costly reason to take AI automation seriously",
+          "link": "https://www.thestreet.com/technology/businesses-have-a-costly-reason-to-take-ai-automation-seriously",
           "fuente": "TheStreet"
         },
         {
-          "titulo": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/",
-          "fuente": "Motley Fool"
+          "titulo": "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+          "link": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m",
+          "fuente": "TIKR"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -344,10 +344,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "NVDA",
       "sector": "Tecnología",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 137.77,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -467,7 +467,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 137.77
         }
       ],
       "noticias": [
@@ -503,18 +503,18 @@
       "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "reversion",
-      "direccion": "long",
-      "confianza": "media",
-      "entrada": NaN,
-      "stop_loss": NaN,
-      "objetivo": NaN,
-      "ratio_riesgo_beneficio": NaN,
-      "razon": "El RSI está en 25.9, una zona de sobreventa que históricamente anticipa un posible giro.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "JPM",
       "sector": "Finanzas",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 300.9,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -634,34 +634,34 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 300.9
         }
       ],
       "noticias": [
         {
+          "titulo": "JPMorgan’s Dimon says targeting post-quantum encryption by July - Reuters",
+          "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-dimon-says-targeting-post-061250296.html",
+          "fuente": "Investing.com"
+        },
+        {
+          "titulo": "JPMorgan Just Upgraded Wells Fargo but Kept Its $92 Target. Here’s What Changed",
+          "link": "https://www.tikr.com/blog/jpmorgan-just-upgraded-wells-fargo-but-kept-its-92-target-heres-what-changed?ref=yahoofinance&tlnk=yf-261218-4rw9q6xh",
+          "fuente": "TIKR"
+        },
+        {
+          "titulo": "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
+          "link": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-jpm-adds-paul-042421546.html",
+          "fuente": "Simply Wall St."
+        },
+        {
+          "titulo": "JPMorgan revamps S&P 500 target for 2027 in a rare flip",
+          "link": "https://www.thestreet.com/investing/stocks/jpmorgan-sp-500-spx-2027-target-cut-7700",
+          "fuente": "TheStreet"
+        },
+        {
           "titulo": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
           "link": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo",
           "fuente": "Barrons.com"
-        },
-        {
-          "titulo": "DOJ blasts JPMorgan, other banks in debanking report",
-          "link": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
-          "fuente": "Banking Dive"
-        },
-        {
-          "titulo": "The Morning Risk Report: Lutnick in the Hot Seat Over Lax Oversight",
-          "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-in-the-hot-seat-over-lax-oversight-bb385f40?siteid=yhoof2&yptr=yahoo",
-          "fuente": "The Wall Street Journal"
-        },
-        {
-          "titulo": "AI stocks are sinking. You may own more than you know",
-          "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/17/do-american-investors-own-too-much-ai-stock/93259468007/",
-          "fuente": "USA TODAY"
-        },
-        {
-          "titulo": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-strategists-see-140-billion-093251198.html",
-          "fuente": "Bloomberg"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -678,10 +678,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "V",
       "sector": "Finanzas",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 423.64,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -801,10 +801,20 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 423.64
         }
       ],
       "noticias": [
+        {
+          "titulo": "Visa (V) Reaches 1 Billion Tap To Phone Payments As AI Commerce Scales",
+          "link": "https://finance.yahoo.com/technology/ai/articles/visa-v-reaches-1-billion-042319707.html",
+          "fuente": "Simply Wall St."
+        },
+        {
+          "titulo": "How Investors Are Reacting To Visa (V) AI Payments Expansion",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-visa-v-ai-031952731.html",
+          "fuente": "Simply Wall St."
+        },
         {
           "titulo": "Mastercard Is 22% of Bilionaire Chuck Akre’s $4.4 Billion Portfolio After a 12% Trim",
           "link": "https://247wallst.com/investing/2026/12/17/mastercard-is-22-of-bilionaire-chuck-akres-4-4-billion-portfolio-after-a-12-trim/",
@@ -819,16 +829,6 @@
           "titulo": "Northern Trust Is Down Nearly 13% in a Month and These 3 Custody Banks Keep Growing Their Dividends",
           "link": "https://247wallst.com/investing/2026/12/17/northern-trust-is-down-nearly-13-in-a-month-and-these-3-custody-banks-keep-growing-their-dividends/",
           "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html",
-          "fuente": "Zacks"
-        },
-        {
-          "titulo": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
-          "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
-          "fuente": "Motley Fool"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -837,18 +837,18 @@
       "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "reversion",
-      "direccion": "long",
-      "confianza": "media",
-      "entrada": NaN,
-      "stop_loss": NaN,
-      "objetivo": NaN,
-      "ratio_riesgo_beneficio": NaN,
-      "razon": "El RSI está en 25.7, una zona de sobreventa que históricamente anticipa un posible giro.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "XOM",
       "sector": "Energía",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 150.13,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -968,10 +968,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 150.13
         }
       ],
       "noticias": [
+        {
+          "titulo": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+          "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?siteid=yhoof2&yptr=yahoo",
+          "fuente": "The Wall Street Journal"
+        },
         {
           "titulo": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
           "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
@@ -991,11 +996,6 @@
           "titulo": "Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
           "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
           "fuente": "24/7 Wall St."
-        },
-        {
-          "titulo": "Samsung Stock Could Offer a 10% Dividend Yield in 2027",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-stock-could-offer-10-164254646.html",
-          "fuente": "GuruFocus.com"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -1004,18 +1004,18 @@
       "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": true,
-      "tipo_setup": "reversion",
-      "direccion": "long",
-      "confianza": "media",
-      "entrada": NaN,
-      "stop_loss": NaN,
-      "objetivo": NaN,
-      "ratio_riesgo_beneficio": NaN,
-      "razon": "El RSI está en 27.6, una zona de sobreventa que históricamente anticipa un posible giro.",
+      "hay_señal": false,
+      "tipo_setup": null,
+      "direccion": null,
+      "confianza": null,
+      "entrada": null,
+      "stop_loss": null,
+      "objetivo": null,
+      "ratio_riesgo_beneficio": null,
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "CVX",
       "sector": "Energía",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 196.74,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1135,7 +1135,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 196.74
         }
       ],
       "noticias": [
@@ -1179,10 +1179,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "AMZN",
       "sector": "Consumo",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 259.43,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1302,7 +1302,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 259.43
         }
       ],
       "noticias": [
@@ -1317,19 +1317,19 @@
           "fuente": "Yahoo Finance Video"
         },
         {
-          "titulo": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
-          "link": "https://finance.yahoo.com/technology/article/amazon-doubles-down-on-threat-to-move-delivery-operations-out-of-nyc-if-mamdani-backed-bill-passes-221757328.html",
-          "fuente": "Yahoo Finance"
+          "titulo": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+          "link": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/",
+          "fuente": "Motley Fool"
         },
         {
-          "titulo": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
-          "link": "https://finance.yahoo.com/economy/policy/articles/amazon-faces-nyc-delivery-curbs-232854571.html",
-          "fuente": "Investing.com"
+          "titulo": "‘Fewer Jobs, Less Tax Revenue, Higher Cost Of Living’: Anthony Pompliano Slams NYC Delivery Bill As Mamdani Celebrates Win Over Amazon",
+          "link": "https://finance.yahoo.com/economy/policy/articles/fewer-jobs-less-tax-revenue-063440501.html",
+          "fuente": "Benzinga"
         },
         {
-          "titulo": "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
-          "link": "https://www.tikr.com/blog/amazons-mix-of-enterprise-frontier-models-and-custom-chips-is-underappreciated-by-the-market-per-eric-sheridan-time-to-buy?ref=yahoofinance&tlnk=yf-261217-cpj446gr",
-          "fuente": "TIKR"
+          "titulo": "Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up",
+          "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-amazon-stock-break-out-ai-growth-new-york-city-delivery-bill/cNddXn5RaP0",
+          "fuente": "Stocktwits"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -1346,10 +1346,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "KO",
       "sector": "Consumo",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 92.79,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1469,15 +1469,10 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 92.79
         }
       ],
       "noticias": [
-        {
-          "titulo": "Here's who gets paid when Avengers: Doomsday hits theaters",
-          "link": "https://finance.yahoo.com/video/heres-gets-paid-avengers-doomsday-120000128.html",
-          "fuente": "Yahoo Finance Video"
-        },
         {
           "titulo": "If a Bear Market Comes, These Consumer Staples Dividend Stocks Are the Safe Place to Be",
           "link": "https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/",
@@ -1497,6 +1492,11 @@
           "titulo": "I Bonds Offer Their Highest Fixed Rate in 20 Years but Dividend Stocks Have a Different Advantage",
           "link": "https://247wallst.com/investing/2026/12/17/i-bonds-offer-their-highest-fixed-rate-in-20-years-but-dividend-stocks-have-a-different-advantage/",
           "fuente": "24/7 Wall St."
+        },
+        {
+          "titulo": "CCEP lines up Coca-Cola bottling takeover in Denmark, Finland",
+          "link": "https://www.just-drinks.com/news/ccep-coca-cola-denmark-finland-franchise/",
+          "fuente": "Just Drinks"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -1513,10 +1513,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "SPY",
       "sector": "Índices",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 719.14,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1636,7 +1636,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 719.14
         }
       ],
       "noticias": [
@@ -1680,10 +1680,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "QQQ",
       "sector": "Índices",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 667.39,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1803,10 +1803,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 667.39
         }
       ],
       "noticias": [
+        {
+          "titulo": "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
+          "link": "https://beincrypto.com/bitcoin-etf-slump-mirrors-qqq-2002/?utm_source=yahoo&utm_medium=syndication",
+          "fuente": "BeInCrypto"
+        },
         {
           "titulo": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
           "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/",
@@ -1826,11 +1831,6 @@
           "titulo": "CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday",
           "link": "https://www.trefis.com/stock/qqq/articles/635630/coreweave-joined-qqq-at-118-in-june-friday-the-fund-must-sell-near-47/2026-12-17",
           "fuente": "Trefis"
-        },
-        {
-          "titulo": "2 Semiconductor ETFs to Watch for Outsized Volume in Trading",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/2-semiconductor-etfs-watch-outsized-151700016.html",
-          "fuente": "Zacks"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -1839,18 +1839,18 @@
       "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "ruptura",
+      "direccion": "long",
+      "confianza": "alta",
+      "entrada": 12.73,
+      "stop_loss": 11.71,
+      "objetivo": 14.77,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio rompió el máximo de los últimos 20 días con un volumen 2.3x el promedio, lo que sugiere que compradores fuertes están entrando.",
       "ticker": "AGLT",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 12.73,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -1970,10 +1970,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 12.73
         }
       ],
       "noticias": [
+        {
+          "titulo": "Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-fire-023750175.html",
+          "fuente": "Insider Monkey"
+        },
         {
           "titulo": "Agility Robotics Soars 24% on Upbeat Update Touting $9 Billion Humanoid Robot Opportunity",
           "link": "https://www.tikr.com/blog/agility-robotics-soars-24-on-upbeat-update-touting-9-billion-humanoid-robot-opportunity?ref=yahoofinance&tlnk=yf-261217-9wxwgvcq",
@@ -1993,11 +1998,6 @@
           "titulo": "Can Agility Robotics (AGLT) Justify Its Price After A 42% Jump?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-justify-price-120822454.html",
           "fuente": "Simply Wall St."
-        },
-        {
-          "titulo": "Agility Robotics (AGLT) Climbs 22% Ahead of This Week’s Business Updates",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-climbs-22-030931569.html",
-          "fuente": "Insider Monkey"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -2014,10 +2014,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "BMNR",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 12.51,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2137,10 +2137,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 12.51
         }
       ],
       "noticias": [
+        {
+          "titulo": "Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
+          "link": "https://finance.yahoo.com/markets/crypto/articles/bitmine-bmnr-suddenly-making-big-024714993.html",
+          "fuente": "Insider Monkey"
+        },
         {
           "titulo": "Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
           "link": "https://www.barrons.com/articles/bitcoin-price-crypto-stocks-2027-outlook-5ad61566?siteid=yhoof2&yptr=yahoo",
@@ -2160,11 +2165,6 @@
           "titulo": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’",
           "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-bill-gates-bitcoin-hacking-warning-engineered-selloff/cNdGdptRaRU",
           "fuente": "Stocktwits"
-        },
-        {
-          "titulo": "Aether Holdings, Inc. (ATHR) Reports Q4 Loss, Beats Revenue Estimates",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/aether-holdings-inc-athr-reports-221001191.html",
-          "fuente": "Zacks"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -2181,10 +2181,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "GLXY",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 10.48,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2304,10 +2304,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 10.48
         }
       ],
       "noticias": [
+        {
+          "titulo": "Galaxy Digital (GLXY) Gets Double-Digit Boost as Data Center Inches Closer to Launch",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/galaxy-digital-glxy-gets-double-025602992.html",
+          "fuente": "Insider Monkey"
+        },
         {
           "titulo": "Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
           "link": "https://www.barrons.com/articles/bitcoin-price-crypto-stocks-2027-outlook-5ad61566?siteid=yhoof2&yptr=yahoo",
@@ -2327,11 +2332,6 @@
           "titulo": "Neocloud Capex Forecast Cut “From $1.2 Trillion Down to $700 Billion,” per George Noble. CoreWeave’s Landlords Feel It First",
           "link": "https://www.tikr.com/blog/neocloud-capex-forecast-cut-from-1-2-trillion-down-to-700-billion-per-george-noble-coreweaves-landlords-feel-it-first?ref=yahoofinance&tlnk=yf-261216-28q436f4",
           "fuente": "TIKR"
-        },
-        {
-          "titulo": "Nebius Pushed Its $7-9 Billion ARR Target to “Perhaps in February or March,” per Ankur Crawford. Neocloud Delays Keep Spreading",
-          "link": "https://www.tikr.com/blog/nebius-pushed-its-7-9-billion-arr-target-to-perhaps-in-february-or-march-per-ankur-crawford-neocloud-delays-keep-spreading?ref=yahoofinance&tlnk=yf-261216-cq96xfvc",
-          "fuente": "TIKR"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -2340,18 +2340,18 @@
       "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "momentum",
+      "direccion": "long",
+      "confianza": "media",
+      "entrada": 107.14,
+      "stop_loss": 98.57,
+      "objetivo": 124.28,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio se movió 23.46% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
       "ticker": "CRDO",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 107.14,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2471,10 +2471,20 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 107.14
         }
       ],
       "noticias": [
+        {
+          "titulo": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+          "link": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh",
+          "fuente": "Stocktwits"
+        },
+        {
+          "titulo": "Credo Technology (CRDO) Gets a Huge Boost From $90B Market Potential",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-crdo-gets-huge-025920585.html",
+          "fuente": "Insider Monkey"
+        },
         {
           "titulo": "Credo Stock Gets New Bullish Coverage As AI Optical Demand Draws Attention",
           "link": "https://finance.yahoo.com/markets/stocks/articles/credo-stock-gets-bullish-coverage-001441996.html",
@@ -2489,16 +2499,6 @@
           "titulo": "Credo vs. Astera Labs: Which AI Connectivity Stock Has More Upside?",
           "link": "https://finance.yahoo.com/technology/ai/articles/credo-vs-astera-labs-ai-143100733.html",
           "fuente": "Zacks"
-        },
-        {
-          "titulo": "Credo Is Down 69% Since June as Rivals Chase Its “93% or Maybe 99%” Cable Share. Time to Buy?",
-          "link": "https://www.tikr.com/blog/credo-is-down-69-since-june-as-rivals-chase-its-93-or-maybe-99-cable-share-time-to-buy?ref=yahoofinance&tlnk=yf-261217-h6j2h33f",
-          "fuente": "TIKR"
-        },
-        {
-          "titulo": "“Hold Our Nose and Own Nvidia”: Bernstein’s Stacy Rasgon Says Even a 30% Revenue Cut Leaves It Cheap",
-          "link": "https://www.tikr.com/blog/hold-our-nose-and-own-nvidia-bernsteins-stacy-rasgon-says-even-a-30-revenue-cut-leaves-it-cheap?ref=yahoofinance&tlnk=yf-261217-gxgj38gw",
-          "fuente": "TIKR"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -2515,10 +2515,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "ALAB",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 237.81,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2638,10 +2638,15 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 237.81
         }
       ],
       "noticias": [
+        {
+          "titulo": "Astera Labs (ALAB) Turns Heads as Xi-Trump Deal Fuels China Hopes",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-alab-turns-heads-030411796.html",
+          "fuente": "Insider Monkey"
+        },
         {
           "titulo": "Astera Labs (ALAB) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth And Risks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-alab-stock-sees-231655028.html",
@@ -2661,11 +2666,6 @@
           "titulo": "What Makes Astera Labs, Inc. (ALAB) a New Buy Stock",
           "link": "https://finance.yahoo.com/markets/stocks/articles/makes-astera-labs-inc-alab-160004056.html",
           "fuente": "Zacks"
-        },
-        {
-          "titulo": "Astera Labs Soars 9% as Chip Rally Extends on Anthropic’s $17 Billion Nvidia Chip Debt Talks",
-          "link": "https://www.tikr.com/blog/astera-labs-soars-9-as-chip-rally-extends-on-anthropics-17-billion-nvidia-chip-debt-talks?ref=yahoofinance&tlnk=yf-261217-wm93m7qq",
-          "fuente": "TIKR"
         }
       ],
       "noticias_sentimiento": "neutral",
@@ -2682,10 +2682,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia bajista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "PENG",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 43.29,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2805,7 +2805,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 43.29
         }
       ],
       "noticias": [
@@ -2841,18 +2841,18 @@
       "noticias_prediccion": "No se pudo generar una perspectiva por un problema técnico al consultar el modelo."
     },
     {
-      "hay_señal": false,
-      "tipo_setup": null,
-      "direccion": null,
-      "confianza": null,
-      "entrada": null,
-      "stop_loss": null,
-      "objetivo": null,
-      "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "hay_señal": true,
+      "tipo_setup": "momentum",
+      "direccion": "short",
+      "confianza": "media",
+      "entrada": 90.87,
+      "stop_loss": 98.14,
+      "objetivo": 76.33,
+      "ratio_riesgo_beneficio": 2.0,
+      "razon": "El precio se movió -9.62% en los últimos 5 días con volumen por encima del promedio, mostrando una aceleración fuerte en esa dirección.",
       "ticker": "GRAL",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 90.87,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -2972,7 +2972,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 90.87
         }
       ],
       "noticias": [
@@ -3016,10 +3016,10 @@
       "stop_loss": null,
       "objetivo": null,
       "ratio_riesgo_beneficio": null,
-      "razon": "Sin tendencia clara ni patrón reconocible por ahora.",
+      "razon": "Tendencia alcista de fondo, pero sin un gatillo claro (ni ruptura, ni pullback a la media, ni RSI extremo) todavía.",
       "ticker": "FA",
       "sector": "Tendencia del día",
-      "precio_al_momento_del_analisis": NaN,
+      "precio_al_momento_del_analisis": 19.97,
       "historial_precios": [
         {
           "fecha": "2026-11-05",
@@ -3139,7 +3139,7 @@
         },
         {
           "fecha": "2026-12-17",
-          "cierre": NaN
+          "cierre": 19.97
         }
       ],
       "noticias": [
